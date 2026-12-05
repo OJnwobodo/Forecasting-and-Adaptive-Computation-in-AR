@@ -1,0 +1,23 @@
+{
+  "model_sha256": "31e4fb0d3a9f767395128197acdb74d947e834fc26fedbb2b726af87c36d9d26",
+  "export_parity_cases": 64,
+  "export_parity_max_error_ms": 1.1769384400395211e-07,
+  "on_device_calls_checked": 4321,
+  "on_device_forecast_max_error_ms": 1.2192073963745997e-05,
+  "fixed_fine_common_h1_h5_windows": 14400,
+  "raw_future_measurement_in_inputs": false,
+  "model_fitting_performed": false,
+  "thresholds_retuned": false,
+  "new_people_used_for_training": false,
+  "status": "exploratory_external_transfer_evaluation",
+  "h1_realized_ms": {
+    "0.05": 14.269949999902565,
+    "0.5": 16.749500000059925,
+    "0.95": 22.04460000004928
+  },
+  "h5_realized_ms": {
+    "0.05": 80.02179999987789,
+    "0.5": 83.52899999999863,
+    "0.95": 106.4060999999924
+  }
+}

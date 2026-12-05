@@ -1,0 +1,2 @@
+metric,analysis_status,n,mean,ci_t_low,ci_t_high,bootstrap_low,bootstrap_high,t_p
+B_successful_placements_per75s,exploratory; not a replacement for the twelve-person primary,11,0.45454545454545453,-1.4304422092392437,2.3395331183301527,-1.0,2.090909090909091,0.6028149148972982

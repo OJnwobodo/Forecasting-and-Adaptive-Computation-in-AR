@@ -1,0 +1,4 @@
+participant_code,session_id,trace_id,layout,shape,pose_count,duration_s,status
+P003,20261127_210036_175,N01,L1,A,44,0.717240,fail_release
+P003,20261127_210036_175,N02,L1,B,167,2.765567,success
+P003,20261127_210036_175,N03,L1,C,141,2.334939,success

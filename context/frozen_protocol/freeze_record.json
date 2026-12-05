@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-26T13:03:40.479458+00:00",
+  "local_prospective_record_not_external_registration": true,
+  "target_enrolled": 12,
+  "source_sha256": "3f097d6623ab80429935f288b6e638ec62c8ec83d733e317d278136af0f8069b",
+  "model_sha256": "31e4fb0d3a9f767395128197acdb74d947e834fc26fedbb2b726af87c36d9d26",
+  "build_identity_sha256": "146642f566b1a2d8ecf9e77c507c9c81cde1c2f244866502794ce5eac69f101a",
+  "qualification_session": "S08_UserStudy_Editor_PC_20261126_125658_444",
+  "protocol_sha256": "ee7b2d93cc4f145258c0d152658744e3c3384f7d35d2da3a7744e74b008bd65c",
+  "analysis_plan_sha256": "bf8e928cbc8b31922d30bde911931de2b247d010b467620dd650031cc2ab6f31",
+  "independent_people_supplied_in_update": 0,
+  "apparatus_version": "s08_final_pilot_1_3"
+}

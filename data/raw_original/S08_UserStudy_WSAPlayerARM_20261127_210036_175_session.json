@@ -1,0 +1,50 @@
+{
+    "apparatusVersion": "s08_final_pilot_1_3",
+    "protocol": "independent_user_validation_short_v1",
+    "sessionId": "20261127_210036_175",
+    "participant": "P003",
+    "status": "complete",
+    "mode": "user_session",
+    "modelSha": "31e4fb0d3a9f767395128197acdb74d947e834fc26fedbb2b726af87c36d9d26",
+    "geometry0Sha": "31b53a6533a2e26b7a0af1de4ae1ee269e1fcb65ce4122b1de3eca4c3b066e80",
+    "geometry1Sha": "618f55772437080338d7bc4b1fd078dc0f67dd712239a59d26d3318cfca85c33",
+    "portalPreview": "closed",
+    "portalPreviewSource": "operator_setup_selection",
+    "applicationVersion": "2.0.0",
+    "unityVersion": "2022.3.38f1",
+    "operatingSystem": "Windows 11 (10.0.22621) 64bit",
+    "deviceAlias": "HL2_01",
+    "requiredInput": "near",
+    "unityBuildGuid": "de4358febdc74ba992fcafb7f414770f",
+    "runtimeSourceSha": "3f097d6623ab80429935f288b6e638ec62c8ec83d733e317d278136af0f8069b",
+    "buildIdentitySha": "146642f566b1a2d8ecf9e77c507c9c81cde1c2f244866502794ce5eac69f101a",
+    "buildIdentityVersion": "s08_user_study_short_v1",
+    "geometry0AssetSha": "31b53a6533a2e26b7a0af1de4ae1ee269e1fcb65ce4122b1de3eca4c3b066e80",
+    "geometry1AssetSha": "618f55772437080338d7bc4b1fd078dc0f67dd712239a59d26d3318cfca85c33",
+    "enrollmentSlot": 3,
+    "allocationCell": 7,
+    "allocationSeed": 20261125,
+    "trialSeed": 20284882,
+    "replayRepetitions": 3,
+    "nativeBuildFlags": 6,
+    "targetEnrolled": 12,
+    "unityDevelopmentBuild": true,
+    "debuggerAttached": false,
+    "tableOffset": 0.0,
+    "tablePosition": {
+        "x": -0.23001840710639954,
+        "y": 1.1219998598098755,
+        "z": 1.0844717025756837
+    },
+    "controlsPosition": {
+        "x": -0.3600717782974243,
+        "y": 1.7019999027252198,
+        "z": 1.5672616958618165
+    },
+    "tableRotation": {
+        "x": 0.0,
+        "y": -0.13118712604045869,
+        "z": 0.0,
+        "w": 0.9913576245307922
+    }
+}

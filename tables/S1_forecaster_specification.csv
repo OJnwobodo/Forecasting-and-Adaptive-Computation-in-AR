@@ -1,0 +1,51 @@
+section,item,value
+Input,0: service_mode,current context
+Input,1: route_samples,current context
+Input,2: route_possible_candidates,current context
+Input,3: object_size_x,current context
+Input,4: object_size_y,current context
+Input,5: object_size_z,current context
+Input,6: local_pose_x,current context
+Input,7: local_pose_y,current context
+Input,8: local_pose_z,current context
+Input,9: yaw_deg,current context
+Input,10: local_velocity_x,current context
+Input,11: local_velocity_z,current context
+Input,12: local_predicted_x,current context
+Input,13: local_predicted_z,current context
+Input,14: block_speed_mps,current context
+Input,15: head_speed_mps,current context
+Input,16: head_angular_dps,current context
+Input,17: nearby_blockers,current context
+Input,18: geometry_triangles,current context
+Input,19: active_obstacles,current context
+Input,20: nearest_obstacle_m,current context
+Input,21: ahead_obstacle_m,current context
+Input,22: ahead_obstacles,current context
+Input,23: current_projection_valid,current context
+Input,24: since_grab_s,current context
+Input,25: past_search_ms,causal history / availability
+Input,26: past_frame_interval_ms,causal history / availability
+Input,27: past_available,causal history / availability
+Input,28: history_observed,causal history / availability
+Setting,TCN layers,4
+Setting,TCN width,32
+Setting,Kernel size,3
+Setting,Dilations,"1, 2, 4, 8"
+Setting,History buffer,32
+Setting,Receptive field,31
+Setting,Learned parameters,12194
+Setting,JSON asset bytes,253967
+Setting,Epochs,25
+Setting,Optimizer,Adam
+Setting,Learning rate,0.001
+Setting,Batch size,256
+Setting,Development seed,4103
+Setting,GBDT estimators,160
+Setting,GBDT depth,3
+Setting,GBDT learning rate,0.05
+Setting,GBDT minimum leaf size,20
+Setting,Geometry-tree depth,3
+Setting,H1 target,work at exactly t+1
+Setting,H5 target,work at exactly t+5
+Setting,Participant data used for fitting,False

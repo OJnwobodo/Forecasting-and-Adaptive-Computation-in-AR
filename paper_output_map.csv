@@ -1,0 +1,16 @@
+manuscript_item,notebook_section,output,definition
+Primary comparisons,4,results/primary_comparisons.csv,planned paired t intervals and two-test Holm
+fig:primary,10,figs/02_preplanned_participant_effects.pdf,participant differences; t-based mean intervals
+fig:replay-timing,10,figs/01_matched_replay_timing_and_detail.pdf,participant means; descriptive absolute-condition bootstrap intervals
+fig:spike-adaptation,10,figs/07_spike_and_adaptation.pdf,post hoc mechanism illustration with exported selection rule
+tab:replay,"5,11",tables/table_replay.tex,twelve-person means and SDs; source-time fine share; terminal-inclusive inference
+tab:live,"6,11",tables/table_live.tex,task and questionnaire means; all/held timing denominators and median row
+tab:forecast,"8,11",tables/table_forecast.tex,"frozen-model transfer; AP n=9, MAE n=12"
+Supplementary Table S1,11,tables/S1_forecaster_specification.tex,29 input channels and frozen model/development settings
+Switch timing,7,results/paired_switch_alignment.csv,"recorded source-time leads, undefined for missing matches"
+Inference overhead,5,results/inference_cost.csv,"all actual calls and all replay poses, including terminal"
+Questionnaire correction,6,results/questionnaire_nine_outcome_correction.csv,additional nine-outcome exploratory Holm family
+Live timing sensitivity,9,results/live_runtime_filtered_sensitivity.csv,centred 31-update rolling-median classifier
+P008 sensitivity,9,results/exclude_P008_sensitivity.csv,"exploratory exclusion, primary cohort unchanged"
+fig:architecture,static,figs/Overview_architecture.pdf,provided vector schematic; editable source under docs
+fig:experiment,static,figs/Hololens_Experiment.png,Unity preparation and on-device montage; source PDF/draw.io under docs

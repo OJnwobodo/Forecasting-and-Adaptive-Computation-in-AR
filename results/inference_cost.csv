@@ -1,0 +1,5 @@
+condition,calls,outer_total_ms,call_weighted_mean_ms,max_call_ms,all_replay_poses,amortized_per_pose_ms
+fixed_fine,0,0.0,,,14865,0.0
+reactive,0,0.0,,,14865,0.0
+reactive_tcn_shadow,4321,2287.267,0.5293374218930803,2.6879,14865,0.15386929027917925
+predictive_tcn,3302,1750.7086,0.5301964264082374,3.4422,14865,0.11777387151025899

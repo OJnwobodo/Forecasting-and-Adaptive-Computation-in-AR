@@ -1,0 +1,18 @@
+{
+  "predictive_policy_cuts": 75,
+  "forecast_triggered_cuts": 22,
+  "fallback_cuts": 53,
+  "matched_forecast_trials": 19,
+  "earlier": 18,
+  "later": 1,
+  "median_lead_ms": 85.40430000000002,
+  "max_lead_ms": 597.556711,
+  "unmatched_forecast_trials": 3,
+  "matched_fallback_trials": 52,
+  "same_pose_fallback_trials": 44,
+  "different_pose_fallback_trials": 8,
+  "observed_expensive_job_after_forecast_cut": 12,
+  "no_observed_expensive_job": 10,
+  "reference_exceeds5_in_next5": 9,
+  "subgroup_status": "post hoc, trial-level descriptive counts; not independent people"
+}

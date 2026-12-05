@@ -1,0 +1,69 @@
+{
+  "protocol": "s05_h1_h5_offline_v1",
+  "declared_date": "2026-11-23",
+  "training_sessions": [
+    "20261122_235652_744",
+    "20261123_125328_393",
+    "20261123_130324_831"
+  ],
+  "validation_sessions": [
+    "20261123_131323_556"
+  ],
+  "test_sessions": [
+    "20261123_131934_251"
+  ],
+  "split_unit": "Entire independently launched headset session. No random frame split.",
+  "test_access_before_freeze": "Only original-file hashes and configuration/completion summaries. No frame-level predictions, errors or label distributions inspected before selection freeze.",
+  "history_frames": 32,
+  "horizons_frames": [
+    1,
+    5
+  ],
+  "target": "Complete uncapped optional search work at exactly frame t+H. Causal cutoff before current frame t reference job.",
+  "scope": "All three services train models; fine service is the primary warning evaluation. Coarse and landing are secondary.",
+  "primary_event_ms": 5.0,
+  "primary_false_alarm_budget": 0.01,
+  "advance_eligible": "Last completed search <=5 ms; current job result is not available at cutoff.",
+  "selection": "Mean H1/H5 fine-service advance-eligible average precision on validation. MAE breaks ties. No post-test retuning or refit.",
+  "alert_calibration": "Per-method/per-horizon validation-negative 99th percentile, moved above ties, on advance-eligible fine frames. Report actual test false-positive rates.",
+  "methods": [
+    "persistence",
+    "ema",
+    "trend",
+    "geometry_tree",
+    "gbdt",
+    "tcn"
+  ],
+  "gbdt_grid": [
+    {
+      "n_estimators": 80,
+      "max_depth": 2
+    },
+    {
+      "n_estimators": 160,
+      "max_depth": 2
+    },
+    {
+      "n_estimators": 80,
+      "max_depth": 3
+    },
+    {
+      "n_estimators": 160,
+      "max_depth": 3
+    }
+  ],
+  "geometry_tree_depths": [
+    2,
+    3
+  ],
+  "tcn_widths": [
+    16,
+    32
+  ],
+  "tcn_epochs": 25,
+  "seed": 4103,
+  "causal_history_padding": "Zero padding plus explicit observation/past-availability masks. Histories reset at grab/service/phase/layout boundaries.",
+  "inference_timing": "Python CPU timing is descriptive host timing, not HoloLens overhead.",
+  "acceptance": "An offline advantage is distinct from improved frame timing or useful guidance under closed-loop adaptation.",
+  "test_frame_sha256": "09fa4bf4ca0574ea75ee0f66f92a2f78ef84fd629f7aaf93d1b966525a0ad7bf"
+}

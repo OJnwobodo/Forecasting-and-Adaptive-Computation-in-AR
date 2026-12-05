@@ -1,0 +1,4 @@
+participant_code,session_id,block_index,layout,condition,allocation_cell,opportunity_window_s,elapsed_s,attempts_initiated,successful_placements,failed_releases,timeouts,status
+P009,20261129_201916_800,1,L0,predictive_tcn,5,75.00,90.003828,7,5,0,2,complete
+P009,20261129_201916_800,2,L0,fixed_fine,5,75.00,90.004716,8,7,0,1,complete
+P009,20261129_201916_800,3,L0,reactive,5,75.00,90.000163,8,8,0,0,complete

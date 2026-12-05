@@ -1,0 +1,3 @@
+population,metric,n,friedman_chi2,friedman_p,kendall_W,analysis_status
+live_all,over18_pct,12,4.666666666666657,0.09697196786440551,0.19444444444444406,additional exploratory comparison
+live_all,over25_pct,12,8.666666666666657,0.013123728736941023,0.3611111111111107,additional exploratory comparison

@@ -1,0 +1,4 @@
+participant_code,session_id,trace_id,layout,shape,pose_count,duration_s,status
+P004,20261128_185117_759,N01,L0,A,0,0.000000,timeout
+P004,20261128_185117_759,N02,L0,B,16,0.505239,fail_release
+P004,20261128_185117_759,N03,L0,C,48,1.559236,timeout

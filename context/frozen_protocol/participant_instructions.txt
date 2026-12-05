@@ -1,0 +1,12 @@
+OBJECT PLACEMENT TASK
+Before START PRACTICE, grab any shape and try TURN. TURN cycles 0/45/90 degrees.
+After release the shape returns automatically; RESET is only setup recovery.
+This setup check is unscored. Controls are above the work surface.
+Move the named shape to its matching target at a comfortable pace. Use TURN
+before grabbing: A needs 0 degrees, B 45 degrees and C 90 degrees. Keep the input
+method selected for your session. Follow a route preview when it is useful.
+Practice until each shape has been placed correctly twice; then record three
+movements and complete three task blocks. The required angles are A=0,B=45,C=90.
+During the timed tasks only the named bright shape moves. A release or deadline ends an attempt; continue with
+the next cue. After each block answer the displayed questions and take a break.
+You can stop at any time. The automatic replay needs no grabbing.

@@ -1,0 +1,28 @@
+{
+  "purpose": "Post-hoc mechanism illustration; no cohort effect estimate.",
+  "selection_rule": "Among forecast-triggered predictive cuts with a matched reactive cut, a positive source-time lead, and >5 ms work at exactly H5 in the separately executed fixed-fine reference, choose the example nearest the median positive lead. Round distances to 6 decimals, then break ties by participant, trace, and repetition.",
+  "forecast_triggered_cuts": 22,
+  "matched_reactive_cuts": 19,
+  "illustration_eligible": 9,
+  "eligible_median_lead_ms": 69.11722300000004,
+  "participant_code": "P007",
+  "trace_id": "N02",
+  "repetition": 2,
+  "layout": "L1",
+  "source_relative_path": "data/raw_original/S08_UserStudy_WSAPlayerARM_20261129_161756_806_frames.csv",
+  "source_sha256": "3e31cd3684dbb85a8572003ec842fbef9d165c5e416894308d3f75012dd24247",
+  "cuts_sha256": "68dc6e294b2c01ea394c3e085b8f3a197ac5fb3fc5aaa5170cd1e30b1c3c8feb",
+  "selected_sessions_sha256": "4fb2b9812494714c84ee587b25a81e2d73bd13f49052932aefbe96cd224d437d",
+  "selected_trace_sha256": "1df529674a27c77e07e16001aed1eaa6ab2d8e65c25288a15565c68b54e56321",
+  "reactive_threshold_ms": 5.0,
+  "predictive_threshold_ms": 4.901585102081299,
+  "time_axis": "Recorded source-motion time; not replay wall time or motion-to-photon latency.",
+  "reference_caveat": "Fixed-fine work is a separately measured replay execution, not an observed unadapted outcome of the predictive execution.",
+  "unchanged": [
+    "raw files",
+    "cohort selection",
+    "models",
+    "controller thresholds",
+    "primary estimates"
+  ]
+}

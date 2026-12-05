@@ -1,0 +1,9 @@
+{
+  "windows": 64,
+  "maximum_absolute_difference_ms": 7.945094466776936e-07,
+  "tolerance_ms": 0.001,
+  "independent_implementation": "NumPy causal convolutions compared with the frozen PyTorch model.",
+  "headset_parity_tested": false,
+  "unity_installed": false,
+  "candidate_sha256": "b96dc83506b90ce34cd367fda58226b3b3c5a0de1ee90c6ccdc6b20aaf641562"
+}

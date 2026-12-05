@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Matched-replay outcomes. Entries are participant means, with SDs in parentheses for interval rates. All policies include twelve participants and 93 trials. Fine share uses recorded source-motion time; inference per trial includes terminal-pose calls and uses participant weighting.}
+\label{tab:replay}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Policy &
+\shortstack{$E_{18}$\\(\%)} &
+\shortstack{$E_{25}$\\(\%)} &
+\shortstack{$S_{\mathrm{fine}}$\\(\%)} &
+\shortstack{Inference\\per trial (ms)}\\
+\midrule
+Fixed fine & 7.32 (2.97) & 3.17 (2.38) & 100.00 & 0\\
+Reactive & 3.24 (1.47) & 0.10 (0.21) & 48.20 & 0\\
+\shortstack[l]{Reactive +\\TCN shadow} & 2.96 (1.19) & 0.12 (0.20) & 47.71 & 22.53\\
+Predictive TCN & 3.49 (1.31) & 0.02 (0.04) & 44.04 & 17.61\\
+\bottomrule
+\end{tabular}
+\end{table}

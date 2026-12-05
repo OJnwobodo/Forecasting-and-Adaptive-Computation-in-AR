@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using these data, code, or frozen models."
+type: software
+title: "Forecasting and Adaptive Computation in Interactive Augmented Reality: A Matched-Motion Evaluation — Reproducibility Materials"
+version: 1.0.0
+authors:
+  - family-names: Nwobodo
+    given-names: Onyeka J.
+  - family-names: Kuaban
+    given-names: Godlove Suila
+  - family-names: Wereszczyński
+    given-names: Kamil
+  - family-names: Michalczuk
+    given-names: Agnieszka
+  - family-names: Cyran
+    given-names: Krzysztof Adam
+

@@ -1,0 +1,15 @@
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Builds/
+.vs/
+*.csproj
+*.sln
+*.pfx
+*.pfx.meta
+*.p12
+*.pem
+*.key
+.env*

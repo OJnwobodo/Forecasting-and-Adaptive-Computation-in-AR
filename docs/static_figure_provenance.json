@@ -1,0 +1,16 @@
+[
+  {
+    "source": "docs/Overview_architecture.pdf",
+    "figure": "figs/Overview_architecture.pdf",
+    "method": "unchanged vector diagram",
+    "source_sha256": "67b80b468c36a716efd106cf35bdc9b7084e116dd5c08a8f263c96d8ac110402",
+    "figure_sha256": "67b80b468c36a716efd106cf35bdc9b7084e116dd5c08a8f263c96d8ac110402"
+  },
+  {
+    "source": "docs/Experiment.drawio.pdf",
+    "figure": "figs/Hololens_Experiment.png",
+    "method": "faithful Poppler rendering, maximum dimension 2200 px",
+    "source_sha256": "1ff0add6e67945d999b26b9a274b1816eb958e4b8ad5ea4b840e97f7a544e855",
+    "figure_sha256": "6885af94d66f1e8c0ca9271a77ab33e73c44f940e8c434786a3a7ecd592c4097"
+  }
+]

@@ -1,0 +1,13 @@
+trial_index,trace_id,condition,repetition,within_trace_position
+1,N01,reactive_tcn_shadow,1,1
+2,N01,predictive_tcn,1,2
+3,N01,reactive,1,3
+4,N01,fixed_fine,1,4
+5,N01,predictive_tcn,2,1
+6,N01,fixed_fine,2,2
+7,N01,reactive_tcn_shadow,2,3
+8,N01,reactive,2,4
+9,N01,fixed_fine,3,1
+10,N01,reactive,3,2
+11,N01,predictive_tcn,3,3
+12,N01,reactive_tcn_shadow,3,4

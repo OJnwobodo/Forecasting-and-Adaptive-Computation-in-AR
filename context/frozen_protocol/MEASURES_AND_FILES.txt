@@ -1,0 +1,23 @@
+FROZEN PILOT MEASUREMENTS
+Control behaviour: per-frame service mode, cut cause, causal forecast clocks,
+fine/coarse route settings and measured work; original model and thresholds.
+Technical primary: paired same-motion replay fine share, alongside >25 ms rate.
+Live primary: successful placements per 75-second initiation window.
+Raw accuracy: pre-assistance position/orientation/height errors and raw goal flag.
+Assisted result: scored goal/error and used_preview flag; keep raw/scored separate.
+Task timing: cue-to-grab and grab-to-end; conditional medians have sample counts.
+Failures: unsuccessful release, no-grab/deadline timeout and interrupted visit.
+Interaction: rotation/input commands, source and debounced contacts in actions.csv.
+Experience: six adapted NASA-TLX dimensions, custom usefulness and discomfort.
+Cost: actual inference times/call counts and shadow replay, with eligibility
+exposure reported. decision_ms already includes inference_ms; never add them.
+Size: exact model JSON bytes plus hash. This is not resident device memory.
+Uncertainty: participant-level paired intervals and bootstrap sensitivity;
+two preplanned primary tests use Holm adjustment. No timing equivalence claim.
+Transfer: new people and two assigned authored layouts; person is independent.
+Reproducibility: source project/dependencies, model, raw files, manifests,
+protocol, source/build identity, notebooks and retained version history.
+
+All conditions share the same rotation, automatic return, tolerances, task UI
+and validation. These task mechanics improve usability and consistency; they
+are not evidence that forecasting improves the outcomes.

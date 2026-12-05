@@ -1,0 +1,83 @@
+{
+  "study_id": "independent_user_validation_short_v1",
+  "version": "1.3.0",
+  "prepared_date": "2026-11-26",
+  "apparatus_version": "s08_final_pilot_1_3",
+  "status": "editor_qualified_headset_technical_check_pending",
+  "target_enrolled": 12,
+  "recruitment_ceiling": 12,
+  "sample_basis": "Fixed feasible enrollment selected by author; estimation with participant-level uncertainty, no guaranteed power or favorable result.",
+  "stopping": "Stop at 12 enrolled independent people. Retain partial visits; no outcome-driven extension/replacement.",
+  "source_of_short_design": "Short version already present in the open Unity project before this UI correction. This update preserves its timing and block count, correcting the target to the latest confirmed 12.",
+  "conditions": [
+    "fixed_fine",
+    "reactive",
+    "predictive_tcn"
+  ],
+  "design": {
+    "independent_unit": "person",
+    "visits_per_person": 1,
+    "live_blocks": 3,
+    "layouts_per_person": 1,
+    "layouts_across_cohort": 2,
+    "allocation_cells": 12,
+    "allocation_seed": 20261125,
+    "opportunity_window_s": 75,
+    "attempt_deadline_s": 15,
+    "block_wall_s": 90,
+    "warmup_s": 30,
+    "practice_successes_per_shape": 2,
+    "practice_uses_assigned_layout": true,
+    "minimum_rest_s": 15,
+    "neutral_motions": 3,
+    "replay_conditions": [
+      "fixed_fine",
+      "reactive",
+      "reactive_tcn_shadow",
+      "predictive_tcn"
+    ],
+    "replay_repetitions": 3,
+    "replay_trials_if_all_eligible": 36
+  },
+  "layout_allocation": "Cells 1-6 use L0; 7-12 use L1. Each layout has all six permutations of the three live conditions. Seeded .NET shuffle maps enrollment slots to cells. Twelve completed visits would give six people per layout; actual completion may be unbalanced.",
+  "model_sha256": "31e4fb0d3a9f767395128197acdb74d947e834fc26fedbb2b726af87c36d9d26",
+  "source_sha256": "3f097d6623ab80429935f288b6e638ec62c8ec83d733e317d278136af0f8069b",
+  "unity_build_guid": "de4358febdc74ba992fcafb7f414770f",
+  "geometry_assets_sha256": {
+    "L0": "31b53a6533a2e26b7a0af1de4ae1ee269e1fcb65ce4122b1de3eca4c3b066e80",
+    "L1": "618f55772437080338d7bc4b1fd078dc0f67dd712239a59d26d3318cfca85c33"
+  },
+  "controller_changes": false,
+  "new_model_training": false,
+  "reactive_threshold_ms": 5,
+  "predictive_h5_threshold_ms": 4.901585102081299,
+  "fine": {
+    "grid": 24,
+    "possible_endpoints": 577,
+    "path_samples": 8
+  },
+  "coarse": {
+    "grid": 12,
+    "possible_endpoints": 145,
+    "path_samples": 4
+  },
+  "table_ui": "Table and legs align automatically with the setup heading, then remain world-locked. Table-position controls are removed. Essential controls are centred above/beyond the work surface. RESET SHAPES is available in setup; only the named bright shape is enabled in task blocks.",
+  "setup_grab_check": "All three shapes accept near/far grabs and TURN before the session starts. Releases are validated, feedback is displayed, and shapes return after 0.65 s. These checks are unscored. START PRACTICE resets objects before baseline/practice.",
+  "rotation_and_return": "TURN cycles 0,45,90 degrees for each shape; targets are A=0,B=45,C=90. Rotation is locked while held. A completed release returns after 0.65 s, resetting rotation to zero; the next cue follows after 0.70 s. RESET SHAPES is setup recovery only. Practice recovers after a 15-second attempt deadline.",
+  "additional_measurements": "UI requests and debounced contacts have stage/attempt context. Attempts record raw and scored goal status, preview assist, raw errors and validation time. Raw accuracy and assisted throughput are separate.",
+  "model_serialized_bytes": 253967,
+  "model_size_definition": "Exact JSON asset bytes, not resident RAM or total application memory.",
+  "input_policy": "AUTO accepts either mode during setup/practice and records the last successful practice mode. That mode is fixed before neutral/live recording; manual FAR/NEAR selection remains available in setup. Rejected input events are retained, and cancellation is deferred until MRTK pointer setup returns.",
+  "motion_implementation": "Direct MRTK ObjectManipulator transform movement; S08 shapes have no Rigidbody force/solver motion. Mandatory geometric final-placement validation and the frozen predictive/reactive policies remain unchanged. Earlier S06/S07 source is preserved.",
+  "replay": "Object-motion computational replay, not a replay of physical wearer camera motion. Geometry setup settles at least 250 ms before pose zero (50 ms in accelerated editor check). Only poses with a following source sample enter paired timing/exposure summaries.",
+  "questionnaire": "Six adapted NASA-TLX dimensions plus custom usefulness (1-7) and discomfort (0-10); one baseline discomfort plus eight items per live block.",
+  "primary_A": "Participant paired TCN-minus-reactive source-time-weighted fine share (percentage points), with timing differences reported alongside.",
+  "primary_B": "Participant paired successful-placement count among attempts cued within a 75-second initiation window, TCN minus reactive.",
+  "analysis": "Average repetitions within trace, then three traces equally within person. Each person has one layout. No within-person layout contrast is available in this short design. Use participant t-based 95% intervals and seeded 10,000-draw participant bootstrap sensitivity; if testing A/B, Holm-adjust a fixed two-test family. Timing equivalence is not tested.",
+  "data_locations": {
+    "raw": "data/independent_user_validation_short_v1/raw_public",
+    "results": "results/independent_user_validation_short_v1/study",
+    "source": "unity-project/independent_user_validation_short_v1"
+  },
+  "independent_participant_data_supplied_in_this_update": 0
+}

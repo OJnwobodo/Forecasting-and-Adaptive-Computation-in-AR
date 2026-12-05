@@ -1,0 +1,151 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Data Coverage}
+
+The twelve completed participant sessions supplied 36 live blocks and 300 questionnaire responses, including baseline discomfort ratings. Of 36 neutral recording attempts, 31 supplied eligible motions and five contained no replayable motion. Each eligible trace was executed three times under four policies, yielding 372 replay trials, or 93 per policy. Each policy received the same recorded motion inputs, with 14{,}772 evaluated following intervals and 249.571~s of recorded source-motion exposure. Including terminal poses gives 14{,}865 replay poses per policy for inference-cost accounting. Model and controller parameters remained frozen throughout the evaluation.
+
+\subsection{Planned Primary Comparisons}
+
+Neither planned primary comparison established an additional benefit of predictive over reactive control (Fig.~\ref{fig:primary}). Participant-mean replay fine-mode share of motion time was 44.04\% under predictive control and 48.20\% under reactive control. The predictive-minus-reactive difference was $-4.16$ percentage points (95\% $t$-based CI $[-9.17,0.85]$; Holm-adjusted $p=0.190$). Seven participant differences were negative, four were zero, and one was positive. The planned participant-bootstrap sensitivity interval, $[-8.96,-0.87]$ percentage points, excluded zero, indicating that evidence for a difference was sensitive to the interval method. Its direction reflects lower retained fine-mode exposure rather than a retained-detail benefit. The specified $t$-based analysis and two-test Holm family remain the primary inference.
+
+Mean successful placements per 75-second initiation window were 6.33 under predictive control and 5.92 under reactive control. Their paired difference was $0.42$ placements (95\% $t$-based CI $[-1.29,2.12]$; Holm-adjusted $p=0.601$). The planned comparisons therefore did not establish greater retained fine computation or higher placement throughput from adding the forecast trigger.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.98\textwidth]{figs/02_preplanned_participant_effects.pdf}
+\caption{The two planned participant-level predictive-minus-reactive comparisons. The primary analysis uses paired $t$-based 95\% confidence intervals and Holm correction across the two tests. Participant-bootstrap intervals are reported as sensitivity analyses.}
+\label{fig:primary}
+\end{figure*}
+
+\subsection{Adaptation and Matched-Replay Timing}
+
+On identical recorded motion inputs, adaptation reduced long application intervals relative to fixed fine computation (Fig.~\ref{fig:replay-timing}; Table~\ref{tab:replay}). Participant-mean $E_{25}$ fell from 3.17\% under fixed fine search to 0.02--0.12\% under the adaptive policies. An additional exploratory Friedman test on this secondary outcome gave $\chi^2(3)=15.94$, $p=0.0012$, and $W=0.44$; each adaptive-versus-fixed signed-rank comparison had Holm-adjusted $p=0.0234$. For $E_{18}$, means fell from 7.32\% to 2.96--3.49\% ($\chi^2(3)=11.36$, $p=0.0099$, $W=0.32$; each adaptive-versus-fixed comparison, adjusted $p=0.0146$). Pairwise correction covered the six policy pairs within each outcome.
+
+
+
+The adaptive policies retained fine mode for 48.20\% (reactive), 47.71\% (shadow), and 44.04\% (predictive) of recorded motion time. These timing improvements were obtained while executing less fine search.
+
+Predictive control did not establish an additional timing benefit over reactive control. Their paired $E_{25}$ difference was $-0.08$ percentage points (participant-bootstrap 95\% CI $[-0.22,0.01]$; Holm-adjusted signed-rank $p=0.625$). For $E_{18}$, the difference was $+0.25$ points ($[-1.03,1.56]$; adjusted $p=0.761$). No timing comparison among the adaptive policies survived the within-outcome Holm correction. These results do not establish timing equivalence, and the policies were not matched for retained fine-search exposure.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.98\textwidth]{figs/01_matched_replay_timing_and_detail.pdf}
+\caption{Matched-motion replay under four policies (twelve participants). (a) Application intervals above 25~ms; the inset enlarges the adaptive policies. (b) Fine-mode share of recorded motion time. Grey lines connect participant estimates; diamonds and error bars show participant means and 95\% percentile bootstrap intervals (10{,}000 participant resamples). Repetitions were averaged within trace, then eligible traces within participant. The intervals describe absolute policy means, not paired policy effects.}
+\label{fig:replay-timing}
+\end{figure*}
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Matched-replay outcomes. Entries are participant means, with SDs in parentheses for interval rates. All policies include twelve participants and 93 trials. Fine share uses recorded source-motion time; inference per trial includes terminal-pose calls and uses participant weighting.}
+\label{tab:replay}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Policy &
+\shortstack{$E_{18}$\\(\%)} &
+\shortstack{$E_{25}$\\(\%)} &
+\shortstack{$S_{\mathrm{fine}}$\\(\%)} &
+\shortstack{Inference\\per trial (ms)}\\
+\midrule
+Fixed fine & 7.32 (2.97) & 3.17 (2.38) & 100.00 & 0\\
+Reactive & 3.24 (1.47) & 0.10 (0.21) & 48.20 & 0\\
+\shortstack[l]{Reactive +\\TCN shadow} & 2.96 (1.19) & 0.12 (0.20) & 47.71 & 22.53\\
+Predictive TCN & 3.49 (1.31) & 0.02 (0.04) & 44.04 & 17.61\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Across all evaluated intervals, the pooled counts above 25~ms were 530, 13, 16, and 5 for fixed fine, reactive, shadow, and predictive policies, respectively. These counts are descriptive: they are not independent participant observations, and their exposure weighting differs from the participant-weighted means in Table~\ref{tab:replay}.
+
+\subsection{Forecast-Triggered Actions and Deployment Cost}
+
+The predictive policy made 75 switches to coarse search: 22 were forecast-triggered and 53 used the reactive fallback. None of the 22 forecast-triggered switches was preceded by an observed search job above 5~ms in its predictive-policy execution. Twelve of these executions contained such a job after the switch, while ten contained none. The reactive policy made 71 switches, all following a measured job above 5~ms as required by its rule. These observations distinguish forecast-triggered actuation from reactive actuation but do not establish how many expensive jobs were prevented.
+
+Nineteen forecast-triggered trials had a corresponding reactive switch on the same recorded trace and repetition. Predictive control switched earlier in 18 and later in one. The median lead across these 19 matched trials was 85.40~ms of recorded source-motion time, with a maximum of 597.56~ms. Three forecast-triggered trials had no corresponding reactive switch and were not assigned an artificial lead. Among 52 matched fallback trials, 44 switched at the same pose as reactive control and eight at a different pose; separately measured search times can cross the reactive threshold at different poses.
+
+Across this post hoc subset of 22 forecast-triggered trials, predictive executions contained fewer search jobs above 5~ms than reactive executions of the same motions (2.0 versus 3.2 per trial), with 6.1 versus 6.6 intervals above 18~ms and 27.5 versus 73.6 fine-search poses. These descriptive counts exclude terminal poses and do not replace the participant-level comparisons or the source-time-weighted fine-share outcome. In the live blocks, 28 of the 65 predictive-policy switches (43\%) were forecast-triggered.
+
+Fig.~\ref{fig:spike-adaptation} illustrates the mechanism in one post hoc example. The forecast reached 9.51~ms while previous measured fine work was 0.49~ms, producing a coarse-mode switch 69~ms of recorded motion before the matched reactive switch. The separately measured fixed-fine execution provides context for the workload rise. More generally, that reference contained work above 5~ms within the next five poses at nine of the 22 forecast-triggered switch positions. It is not the unobserved fine-search outcome of the adapted execution, so it cannot establish a count of prevented spikes.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figs/07_spike_and_adaptation.pdf}
+\caption{Example of matched-motion replay (P007, trace N02, repetition 2, layout L1). (a) Measured search-job time under fixed fine search (a separately executed reference), reactive control, and predictive control. (b) Inputs available before the current search: the H5 forecast reached 9.51\,ms, above the 4.90\,ms trigger, while measured past fine work was 0.49\,ms. Forecasts are plotted at their issue times. (c) The forecast triggered coarse search 69\,ms of recorded motion time before the reactive switch. This post hoc illustration is one of 22 forecast-triggered switches among 75 switches under the predictive policy.}
+\label{fig:spike-adaptation}
+\end{figure*}
+
+Predictive replay executed 3{,}302 inference calls, totalling 1{,}750.71~ms, and shadow replay executed 4{,}321 calls, totalling 2{,}287.27~ms. Mean call times were 0.530 and 0.529~ms, equivalent to approximately 3.2\% of a nominal 16.67~ms update; maximum observed call times were 3.44 and 2.69~ms. Amortised across all replay poses, including terminal poses, these costs were 0.118 and 0.154~ms per pose.
+
+The shadow-versus-reactive comparison did not establish a difference in long-interval rates: the paired $E_{18}$ difference was $-0.28$ percentage points (participant-bootstrap 95\% CI $[-0.84,0.23]$; Holm-adjusted $p=0.761$), and the $E_{25}$ difference was $+0.02$ points ($[-0.03,0.07]$; adjusted $p=0.813$). This does not establish zero overhead or timing equivalence. Because inference stops after the coarse latch, predictive and shadow policies incur different total inference exposure. The shadow policy therefore provides an overhead comparison, while per-call costs and call counts quantify the unequal inference exposure. Decision time already includes inference time.
+
+\subsection{Live Task Outcomes and Application Timing}
+
+Table~\ref{tab:live} reports live outcomes for the completed cohort. Mean successful-placement counts were 6.42 under fixed fine, 5.92 under reactive, and 6.33 under predictive control. An additional exploratory Friedman test gave $p=0.839$. Placements rose across block positions (5.3, 6.3, and 7.0), consistent with practice; counterbalancing placed each policy in each block position equally often. The adapted raw workload composite, usefulness, and discomfort also showed no established policy differences ($p=0.937$, $0.956$, and $0.257$, respectively). Temporal demand had an unadjusted omnibus $p=0.046$. An additional exploratory Holm correction across the eight questionnaire items and their workload composite left no outcome significant (temporal demand, adjusted $p=0.412$). These findings do not establish equal task performance or equal user experience.
+
+Live timing depends strongly on the update set. The planned held-update summaries have defined rates for eleven fixed-fine, twelve reactive, and eleven predictive blocks. P002's predictive block and P008's fixed-fine block contain no held-object updates, so their held-update rates are undefined, while their task counts and all-update timing remain included. Ten participants have defined held-update rates under all three policies.
+
+Two blocks operated at approximately 30 updates per second: P002's predictive block and P004's reactive block, with all-update $E_{25}$ rates of 98.89\% and 99.26\%. Each block contributes about 8 percentage points to its policy's twelve-participant mean, explaining the higher all-update means under adaptive control. Sustained long-interval periods were not confined to adaptive policies: 29.4\% of P004's fixed-fine updates had a 31-update rolling median interval above 25~ms. The cause of these periods remains unresolved.
+
+Participant medians showed a different ordering from the means: all-update $E_{25}$ medians were 0.44\%, 0.07\%, and 0.15\% under fixed fine, reactive, and predictive control, and each adaptive policy had a lower rate than fixed fine for ten of the twelve participants. An additional exploratory Friedman test on all-update $E_{25}$ gave $p=0.013$ ($W=0.36$), but neither adaptive-versus-fixed contrast survived Holm correction (adjusted $p=0.127$ for each); predictive versus reactive gave adjusted $p=0.339$. For all-update $E_{18}$, the omnibus $p=0.097$. Thus, the live median and participant-wise patterns were descriptively consistent with replay, without establishing a pairwise live timing benefit. The low held-only predictive mean cannot be interpreted as a block-wide timing advantage. Runtime-filtered diagnostics are exploratory and do not replace the complete-cohort analyses.
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Live outcomes. Unless marked as medians or sample counts, entries are participant means. Task, questionnaire, and all-update summaries include twelve participants per policy. Held-update rates use the eligible participant counts shown. Workload is the adapted raw NASA-TLX-style composite; usefulness and discomfort are separate custom items.}
+\label{tab:live}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Measure & Fixed fine & Reactive & Predictive\\
+\midrule
+Successful placements & 6.42 & 5.92 & 6.33\\
+Failed releases & 0.08 & 0.25 & 0.67\\
+Timeouts & 1.42 & 1.42 & 1.17\\
+Workload (0--100) & 40.63 & 38.33 & 36.39\\
+Usefulness (1--7) & 3.92 & 3.75 & 3.83\\
+Discomfort (0--10) & 1.00 & 1.83 & 1.00\\
+\addlinespace
+$E_{18}^{\mathrm{live,all}}$ (\%) & 6.38 & 11.52 & 11.36\\
+$E_{25}^{\mathrm{live,all}}$ (\%) & 2.88 & 8.34 & 8.35\\
+$E_{25}^{\mathrm{live,all}}$ median (\%) & 0.44 & 0.07 & 0.15\\
+\addlinespace
+Held-update participant $n$ & 11 & 12 & 11\\
+$E_{18}^{\mathrm{live,held}}$ (\%) & 9.23 & 11.60 & 3.70\\
+$E_{25}^{\mathrm{live,held}}$ (\%) & 4.50 & 8.36 & 0.14\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Raw and scored placement outcomes, conditional task durations, individual questionnaire items, and their eligible counts are supplied in the accompanying repository. Missing grabs, releases, and held-update rates are not converted into zero-valued measurements.
+
+\subsection{Exploratory Forecast Transfer}
+
+Unadapted fixed-fine replay supplied 14{,}400 common H1/H5 windows. The advance-available subset contained 13{,}399 windows, including 231 positive H1 and 534 positive H5 targets (pooled positive rates of 1.7\% and 4.0\%). These overlapping windows from repeated executions are not independent participants. Table~\ref{tab:forecast} reports participant means: AP summaries include nine participants with both target classes, while MAE summaries include all twelve. The pooled prevalences use different weighting from the participant-mean AP values and are reported as dataset characteristics.
+
+GBDT had the highest mean warning AP at both horizons, while persistence had the lowest mean absolute error in this subset. The TCN selected during development did not retain the highest AP ranking on the new users. At the deployed H5 horizon, its mean AP was .292 compared with .157 for persistence, .313 for the geometry tree, and .464 for GBDT; at H1, it was lower than persistence. These are descriptive rankings. Among the nine eligible participants, the GBDT-minus-TCN difference in H5 AP was 0.172 (95\% $t$-based CI $[-0.006,0.350]$). This comparison did not establish GBDT superiority, and the offline GBDT evaluation is not evidence of its closed-loop performance. No models or warning thresholds were changed in response to these results.
+
+Median realised forecast horizons were 16.75~ms for H1 and 83.53~ms for H5, with fifth--95th percentiles of 14.27--22.04~ms and 80.02--106.41~ms, respectively. These durations contextualise the frame-based forecasts separately from the source-time switch leads reported above.
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Exploratory forecast transfer on advance-available fixed-fine replay origins. AP values are means over nine eligible participants; MAE values are means over twelve. All methods and thresholds were frozen before the user recordings.}
+\label{tab:forecast}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Method & H1 AP & H5 AP & H1 MAE & H5 MAE\\
+       &       &       & (ms) & (ms)\\
+\midrule
+Persistence & .370 & .157 & .373 & .995\\
+EMA & .105 & .128 & .704 & 1.313\\
+Trend & .164 & .161 & .602 & 1.263\\
+Geometry tree & .168 & .313 & .583 & 1.048\\
+GBDT & .449 & .464 & .378 & 1.044\\
+TCN & .130 & .292 & .592 & 1.158\\
+\bottomrule
+\end{tabular}
+\end{table}

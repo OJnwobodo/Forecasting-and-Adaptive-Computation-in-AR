@@ -1,0 +1,2 @@
+metric,analysis_status,n,mean,ci_t_low,ci_t_high,bootstrap_low,bootstrap_high,t_p
+H5 warning AP,exploratory frozen-model transfer,9,0.1720437053005156,-0.006210750020159944,0.3502981606211911,0.02674946660449726,0.3087889349120685,0.05667960243149345

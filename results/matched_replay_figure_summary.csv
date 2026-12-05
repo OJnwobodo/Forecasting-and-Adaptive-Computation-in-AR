@@ -1,0 +1,9 @@
+metric,condition,participant_n,mean,ci95_low,ci95_high,interval,resamples,seed
+over25_pct,fixed_fine,12,3.1697760399702037,1.874473005173572,4.4820019575689845,"percentile participant bootstrap, absolute condition",10000,20261125
+over25_pct,reactive,12,0.10440034418147187,0.013227513227513218,0.237933553310003,"percentile participant bootstrap, absolute condition",10000,20261125
+over25_pct,reactive_tcn_shadow,12,0.12113742309845475,0.037108834091978536,0.24579010562942974,"percentile participant bootstrap, absolute condition",10000,20261125
+over25_pct,predictive_tcn,12,0.02354296866039599,0.003416700833675,0.049495579879400314,"percentile participant bootstrap, absolute condition",10000,20261125
+fine_share_pct,fixed_fine,12,100.0,100.0,100.0,"percentile participant bootstrap, absolute condition",10000,20261125
+fine_share_pct,reactive,12,48.1986067414149,29.642724949320158,69.05859957104157,"percentile participant bootstrap, absolute condition",10000,20261125
+fine_share_pct,reactive_tcn_shadow,12,47.70722405576472,29.148629231696685,68.488439743605,"percentile participant bootstrap, absolute condition",10000,20261125
+fine_share_pct,predictive_tcn,12,44.042413265138975,26.539435659552474,63.679844168984154,"percentile participant bootstrap, absolute condition",10000,20261125

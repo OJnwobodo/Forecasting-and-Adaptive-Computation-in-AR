@@ -1,0 +1,14 @@
+FINAL PILOT RUN CARD
+Deploy E:/IndependentUserStudyBuild/FinalPilot/LatencyGym.sln as Release | ARM64.
+Launch the installed app without the debugger and keep live preview closed.
+One T-coded technical check: grab/release each shape, use TURN for B=45 and
+C=90, confirm correct/incorrect feedback and automatic return, finish the short
+practice/task/questionnaire/replay flow, and save all 15 matching files.
+After functional confirmation, use this unchanged build for P001-P012. The app
+assigns order/layout and starts the next participant without closing. Practice
+requires two successes for each shape on that person's assigned layout.
+Keep all successes, errors, timeouts and incomplete visits. Do not tune the
+model/controller or add participants based on the direction of the results.
+Keep earlier versions/files separate using source/build hashes. This pilot
+tests the research questions; its usability features do not guarantee a positive
+effect or publication acceptance.

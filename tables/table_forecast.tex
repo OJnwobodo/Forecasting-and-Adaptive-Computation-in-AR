@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Exploratory forecast transfer on advance-available fixed-fine replay origins. AP values are means over nine eligible participants; MAE values are means over twelve. All methods and thresholds were frozen before the user recordings.}
+\label{tab:forecast}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Method & H1 AP & H5 AP & \shortstack{H1 MAE\\(ms)} & \shortstack{H5 MAE\\(ms)}\\
+\midrule
+Persistence & .370 & .157 & .373 & .995\\
+EMA & .105 & .128 & .704 & 1.313\\
+Trend & .164 & .161 & .602 & 1.263\\
+Geometry tree & .168 & .313 & .583 & 1.048\\
+GBDT & .449 & .464 & .378 & 1.044\\
+TCN & .130 & .292 & .592 & 1.158\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+participant_code,cause,cuts
+P001,predictive,8
+P001,reactive_fallback,1
+P003,reactive_fallback,7
+P004,predictive,7
+P004,reactive_fallback,1
+P005,reactive_fallback,3
+P005,predictive,1
+P006,predictive,2
+P007,predictive,9
+P007,reactive_fallback,2
+P009,reactive_fallback,7
+P010,reactive_fallback,4
+P011,reactive_fallback,9
+P012,reactive_fallback,3
+P012,predictive,1

@@ -1,0 +1,17 @@
+{
+  "evaluation_participants": 12,
+  "raw_files": 180,
+  "raw_files_unchanged_after_execution": true,
+  "executed_notebook_cells": 12,
+  "notebook_errors": 0,
+  "paper_numeric_check_groups": 113,
+  "all_paper_numeric_checks_passed": true,
+  "notebook_v4_5_schema_valid": true,
+  "analytical_pdf_figures_rendered_and_inspected": 3,
+  "static_manuscript_illustrations_included": 2,
+  "paper_tables_compile": true,
+  "supplementary_table_S1_compiles": true,
+  "earlier_participant_raw_data_included": false,
+  "legacy_evidence_directory_reads": false,
+  "participant_data_used_for_model_fitting": false
+}

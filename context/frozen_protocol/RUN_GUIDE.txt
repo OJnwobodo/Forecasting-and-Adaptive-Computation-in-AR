@@ -1,0 +1,47 @@
+CURRENT S08 SHORT STUDY â€” DEPLOY AND RUN
+Open E:/IndependentUserStudyBuild/FinalPilot/LatencyGym.sln.
+In Visual Studio choose Release | ARM64. Deploy, then open the installed app
+manually without its debugger. Close Device Portal live preview while recording.
+
+First run one TECHNICAL CHECK (T001). This is apparatus checking, not P001.
+Check that the table faces you, controls are visible above it, ray+pinch/near grab work,
+and all matching S08 files are saved. This engineering mode shortens timings.
+
+Setup: face forward when the app opens; the table is aligned automatically.
+Table-position buttons are removed. Controls are centred above and beyond the
+work surface and remain world-locked. All three shapes can be grabbed and rotated
+for an unscored movement check. TURN cycles 0 -> 45 -> 90 -> 0 degrees. Releases
+show correct/incorrect feedback and return automatically after about 0.65 seconds.
+RESET SHAPES is only a setup recovery control.
+Use PREVIEW to record CLOSED. INPUT AUTO detects the mode during practice;
+FAR/NEAR can also be chosen explicitly in setup. The last accepted practice mode
+is then fixed for neutral/live tasks. TURN A/B/C is above the table, before grab.
+
+For independent participants select USER SESSION and P001 through P012. The app
+assigns the order/layout automatically; do not select an order by its outcome.
+START PRACTICE resets all shapes and asks baseline discomfort. Place A/B/C successfully twice each and
+complete the 30-second warm-up. A target rotation is 0 deg, B 45 deg, C 90 deg.
+Use the matching TURN button before grabbing; wrist orientation stays locked.
+Practice uses the assigned layout and recovers automatically after a 15-second
+attempt deadline. No manual reset is needed between placements.
+RECORD MOTION records three first attempts on that person's assigned layout.
+Move the cued shape to its goal; route guidance is absent in these recordings.
+
+START TASK begins three policy blocks. Each allows new cues for 75 seconds and
+ends at 90 seconds; an attempt ends at first release or its 15-second deadline.
+After each block answer eight items with +/- and CONFIRM ANSWER. Rest at least
+15 seconds, or longer if desired. STOP SESSION is available on the control panel.
+The bright named shape is the one to grab; other shapes are dimmed and locked.
+Removing the headset in rest/questions suspends the idle screen; removing it
+during active tasks/replay saves an interrupted session instead of hiding it.
+
+After the tasks choose START REPLAY and keep the headset/app active. No grabbing
+is needed. Three neutral motions run through four policies, three repetitions
+each: 36 trials if all traces are eligible. Wait for SESSION SAVED.
+Download ALL matching S08_UserStudy_* files from app LocalState together
+(15 files for a complete session, including _actions.csv). NEXT PARTICIPANT starts the next code without
+closing the app. Technical runs do not consume a participant slot. Stop at P012.
+Allow roughly 10-15 minutes per visit; questions and longer rests can extend it.
+
+Keep the earlier files/results. No participant results are promised by editor
+qualification. The older long-study run guide is design history, not this app.

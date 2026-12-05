@@ -1,0 +1,10 @@
+population,metric,n,friedman_chi2,friedman_p,kendall_W,holm_across_nine_outcomes,analysis_status
+live_task_questionnaire,raw_tlx_mean,12,0.1304347826086956,0.9368637752000992,0.0054347826086956,1.0,additional exploratory family correction
+live_task_questionnaire,mental_demand,12,0.6428571428571429,0.7251124219221319,0.0267857142857142,1.0,additional exploratory family correction
+live_task_questionnaire,physical_demand,12,0.0740740740740572,0.9636404443012944,0.0030864197530857,1.0,additional exploratory family correction
+live_task_questionnaire,time_pressure,12,6.166666666666667,0.0458063141726214,0.2569444444444445,0.41225682755359255,additional exploratory family correction
+live_task_questionnaire,performance_higher_worse,12,2.0,0.3678794411714424,0.0833333333333333,1.0,additional exploratory family correction
+live_task_questionnaire,effort,12,1.866666666666652,0.393240720868601,0.0777777777777771,1.0,additional exploratory family correction
+live_task_questionnaire,frustration,12,0.0799999999999818,0.960789439152332,0.0033333333333325,1.0,additional exploratory family correction
+live_task_questionnaire,usefulness_1to7,12,0.0909090909090702,0.9555630362682942,0.0037878787878779,1.0,additional exploratory family correction
+live_task_questionnaire,discomfort_0to10,12,2.714285714285682,0.2573951420525722,0.1130952380952367,1.0,additional exploratory family correction

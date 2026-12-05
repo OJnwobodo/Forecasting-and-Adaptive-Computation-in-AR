@@ -1,0 +1,117 @@
+{
+  "protocol": "s05_h1_h5_offline_v1",
+  "selected_learned_family": "tcn",
+  "selected_configs": {
+    "geometry_tree": {
+      "max_depth": 3
+    },
+    "gbdt": {
+      "n_estimators": 160,
+      "max_depth": 3
+    },
+    "tcn": {
+      "width": 32,
+      "epochs": 25
+    }
+  },
+  "alert_thresholds_ms": {
+    "persistence": [
+      2.3048000335693364,
+      3.292700052261353
+    ],
+    "ema": [
+      6.117412044247746,
+      6.903807169155911
+    ],
+    "trend": [
+      3.6907974878946943,
+      5.399559338887534
+    ],
+    "geometry_tree": [
+      7.548288690219136,
+      7.501406098026356
+    ],
+    "gbdt": [
+      2.6741453247308544,
+      5.03210220906201
+    ],
+    "tcn": [
+      5.045685664344547,
+      4.901585039692351
+    ]
+  },
+  "feature_channels": [
+    "service_mode",
+    "route_samples",
+    "route_possible_candidates",
+    "object_size_x",
+    "object_size_y",
+    "object_size_z",
+    "local_pose_x",
+    "local_pose_y",
+    "local_pose_z",
+    "yaw_deg",
+    "local_velocity_x",
+    "local_velocity_z",
+    "local_predicted_x",
+    "local_predicted_z",
+    "block_speed_mps",
+    "head_speed_mps",
+    "head_angular_dps",
+    "nearby_blockers",
+    "geometry_triangles",
+    "active_obstacles",
+    "nearest_obstacle_m",
+    "ahead_obstacle_m",
+    "ahead_obstacles",
+    "current_projection_valid",
+    "since_grab_s",
+    "past_search_ms",
+    "past_frame_interval_ms",
+    "past_available",
+    "history_observed"
+  ],
+  "history_frames": 32,
+  "horizons_frames": [
+    1,
+    5
+  ],
+  "plan_sha256": "861e74c7f9c4ca75f2ce74c7e5ad3052ca6b518b9139b1e8f51ae36109a6208f",
+  "script_sha256": "8c4d711cbf89a2b684a0bafb7cb994ab0f562c812841c6ad54e5b62ed96d6771",
+  "audit_helper_sha256": "518c88c3cc5be48b37aba11687a19c00d2380bd03d3e932a15a48fe946476cd8",
+  "artifacts": {
+    "gbdt.pkl": "a76e91b674d82c2f72281e711c3a8349402c5d1774f557458c95fb48de0d76d1",
+    "geometry_tree.pkl": "376df72c2bfef1aaa091e280de198166e65e7e57cae87bb50df911a03d744bd8",
+    "tcn.pt": "7f98b61484300606a7258f64be4596951e5df4d0a02b6b15a860dfac751f2fb1",
+    "tcn_normalization.json": "f9dd9ea54291f1b96f6a2ea327050880a0d46df93383974ba2ab3a80ccaa256e"
+  },
+  "training_sessions": [
+    "20261122_235652_744",
+    "20261123_125328_393",
+    "20261123_130324_831"
+  ],
+  "validation_sessions": [
+    "20261123_131323_556"
+  ],
+  "test_sessions": [
+    "20261123_131934_251"
+  ],
+  "test_not_used_for_selection": true,
+  "no_refit_after_validation": true,
+  "selection_reason": "Largest mean H1/H5 fine-service advance-only validation AP. MAE breaks ties.",
+  "fixed_parameters": {
+    "learning_rate": 0.05,
+    "gbdt_min_samples_leaf": 20,
+    "geometry_min_samples_leaf": 40,
+    "tcn_learning_rate": 0.001,
+    "tcn_batch_size": 256,
+    "tcn_dilations": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "tcn_kernel": 3,
+    "seed": 4103
+  }
+}

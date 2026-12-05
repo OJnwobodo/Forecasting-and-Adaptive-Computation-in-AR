@@ -1,0 +1,17 @@
+{
+  "record_date": "2026-12-02",
+  "recorded_before_condition_outcomes_were_summarized": true,
+  "archive_sha256": "210719c3adcfcade06d01ca096f68753fd30b2b75e6e34dfc0f1da93facc5cd3",
+  "author_identity_confirmation": "The 12 completed sessions are 12 different people; earlier unfinished logs may use reused codes.",
+  "author_questionnaire_confirmation": "The same explanation of each scale's endpoints was given to all 12 completed participants.",
+  "selection_rule": "Use the single recorded complete, audit-passing native session for each P001-P012. Assert uniqueness. Keep every other supplied record in the session inventory and raw archive. No outcome-based session choice.",
+  "scope_deviation": "This is an analysis of 12 distinct completed participants. Earlier unfinished records may use reused identifiers and cannot be linked confidently to people. Do not equate 12 completed codes with exactly 12 enrolled people or analyse earlier P001 records as the same person's repeated visit.",
+  "independent_unit": "participant",
+  "primary_A": "Predictive TCN minus reactive fine-mode share in percentage points; source-time weighted within replay trial, then mean across repetitions within trace and mean across eligible traces within participant.",
+  "primary_B": "Predictive TCN minus reactive successful placements among attempts initiated in each 75-second live window.",
+  "primary_inference": "Paired t 95% confidence intervals, two-sided paired t tests and Holm correction for a fixed family of two primary tests; 10000 participant bootstrap draws with seed 20261125 as planned sensitivity.",
+  "secondary": "Participant-level timing tails, live work and mode exposure, task errors and durations, questionnaire dimensions, inference/control costs and allocation/order descriptions. Timing equivalence will not be tested or inferred from nonsignificance.",
+  "additional_exploratory": "Exact paired sign-flip sensitivity; frozen-model transfer accuracy on full-fine new-user replay logs; descriptive anticipation and shadow comparisons; stratification by authored layout, input mode and eligible-trace coverage.",
+  "missing_traces": "Use eligible recorded traces under the existing plan. Report five empty neutral recordings explicitly. No synthetic traces or zero imputation.",
+  "not_done": ["new training", "controller retuning", "participant recruitment", "new headset experiments", "physical motion-to-photon measurement", "public data upload"]
+}

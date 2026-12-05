@@ -1,0 +1,58 @@
+\begingroup\footnotesize
+\begin{longtable}{@{}p{.12\textwidth}p{.36\textwidth}p{.42\textwidth}@{}}
+\caption{Forecaster inputs and frozen development/deployment settings.}\label{tab:s1}\\
+\toprule Category & Item & Definition or value\\\midrule\endfirsthead
+\toprule Category & Item & Definition or value\\\midrule\endhead
+Input & 0: service\_mode & current context\\
+Input & 1: route\_samples & current context\\
+Input & 2: route\_possible\_candidates & current context\\
+Input & 3: object\_size\_x & current context\\
+Input & 4: object\_size\_y & current context\\
+Input & 5: object\_size\_z & current context\\
+Input & 6: local\_pose\_x & current context\\
+Input & 7: local\_pose\_y & current context\\
+Input & 8: local\_pose\_z & current context\\
+Input & 9: yaw\_deg & current context\\
+Input & 10: local\_velocity\_x & current context\\
+Input & 11: local\_velocity\_z & current context\\
+Input & 12: local\_predicted\_x & current context\\
+Input & 13: local\_predicted\_z & current context\\
+Input & 14: block\_speed\_mps & current context\\
+Input & 15: head\_speed\_mps & current context\\
+Input & 16: head\_angular\_dps & current context\\
+Input & 17: nearby\_blockers & current context\\
+Input & 18: geometry\_triangles & current context\\
+Input & 19: active\_obstacles & current context\\
+Input & 20: nearest\_obstacle\_m & current context\\
+Input & 21: ahead\_obstacle\_m & current context\\
+Input & 22: ahead\_obstacles & current context\\
+Input & 23: current\_projection\_valid & current context\\
+Input & 24: since\_grab\_s & current context\\
+Input & 25: past\_search\_ms & causal history / availability\\
+Input & 26: past\_frame\_interval\_ms & causal history / availability\\
+Input & 27: past\_available & causal history / availability\\
+Input & 28: history\_observed & causal history / availability\\
+Setting & TCN layers & 4\\
+Setting & TCN width & 32\\
+Setting & Kernel size & 3\\
+Setting & Dilations & 1, 2, 4, 8\\
+Setting & History buffer & 32\\
+Setting & Receptive field & 31\\
+Setting & Learned parameters & 12194\\
+Setting & JSON asset bytes & 253967\\
+Setting & Epochs & 25\\
+Setting & Optimizer & Adam\\
+Setting & Learning rate & 0.001\\
+Setting & Batch size & 256\\
+Setting & Development seed & 4103\\
+Setting & GBDT estimators & 160\\
+Setting & GBDT depth & 3\\
+Setting & GBDT learning rate & 0.05\\
+Setting & GBDT minimum leaf size & 20\\
+Setting & Geometry-tree depth & 3\\
+Setting & H1 target & work at exactly t+1\\
+Setting & H5 target & work at exactly t+5\\
+Setting & Participant data used for fitting & False\\
+\bottomrule
+\end{longtable}
+\endgroup

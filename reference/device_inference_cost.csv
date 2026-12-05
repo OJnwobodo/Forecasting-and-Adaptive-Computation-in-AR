@@ -1,0 +1,5 @@
+condition,all_calls_including_terminal,outer_stopwatch_total_ms,outer_call_weighted_mean_ms,internal_runtime_total_ms,internal_call_weighted_mean_ms,all_held_pose_rows,outer_amortized_per_held_pose_ms,max_observed_call_ms,participant_mean_per_call_ms
+Fixed fine,0,0.0,,0.0,,14865,0.0,,
+Predictive TCN,3302,1750.7086,0.5301964264082374,1735.2196,0.5255056329497274,14865,0.11777387151025899,3.4422,0.5311927176376315
+Reactive,0,0.0,,0.0,,14865,0.0,,
+Reactive + TCN shadow,4321,2287.267,0.5293374218930803,2268.8052,0.5250648461004397,14865,0.15386929027917925,2.6879,0.5266140537633787

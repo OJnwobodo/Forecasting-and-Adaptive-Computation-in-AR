@@ -1,0 +1,114 @@
+claim,status
+A_fine_share_pp:n,PASS
+A_fine_share_pp:mean,PASS
+A_fine_share_pp:ci_t_low,PASS
+A_fine_share_pp:ci_t_high,PASS
+A_fine_share_pp:bootstrap_low,PASS
+A_fine_share_pp:bootstrap_high,PASS
+A_fine_share_pp:t_p,PASS
+A_fine_share_pp:holm_two_primary,PASS
+B_successful_placements_per75s:n,PASS
+B_successful_placements_per75s:mean,PASS
+B_successful_placements_per75s:ci_t_low,PASS
+B_successful_placements_per75s:ci_t_high,PASS
+B_successful_placements_per75s:bootstrap_low,PASS
+B_successful_placements_per75s:bootstrap_high,PASS
+B_successful_placements_per75s:t_p,PASS
+B_successful_placements_per75s:holm_two_primary,PASS
+fixed_fine:over18_mean_pct,PASS
+fixed_fine:over18_sd_pct,PASS
+fixed_fine:over25_mean_pct,PASS
+fixed_fine:over25_sd_pct,PASS
+fixed_fine:fine_share_mean_pct,PASS
+predictive_tcn:over18_mean_pct,PASS
+predictive_tcn:over18_sd_pct,PASS
+predictive_tcn:over25_mean_pct,PASS
+predictive_tcn:over25_sd_pct,PASS
+predictive_tcn:fine_share_mean_pct,PASS
+reactive:over18_mean_pct,PASS
+reactive:over18_sd_pct,PASS
+reactive:over25_mean_pct,PASS
+reactive:over25_sd_pct,PASS
+reactive:fine_share_mean_pct,PASS
+reactive_tcn_shadow:over18_mean_pct,PASS
+reactive_tcn_shadow:over18_sd_pct,PASS
+reactive_tcn_shadow:over25_mean_pct,PASS
+reactive_tcn_shadow:over25_sd_pct,PASS
+reactive_tcn_shadow:fine_share_mean_pct,PASS
+replay pooled interval denominator,PASS
+replay trial counts,PASS
+replay pooled long counts,PASS
+live scopes:eligible_updates,PASS
+live scopes:over18_pct,PASS
+live scopes:over25_pct,PASS
+live scopes:p99_interval_ms,PASS
+live scopes:fps,PASS
+replay:n,PASS
+replay:friedman_chi2,PASS
+replay:friedman_p,PASS
+replay:kendall_W,PASS
+replay:n,PASS
+replay:mean,PASS
+replay:bootstrap_low,PASS
+replay:bootstrap_high,PASS
+replay:signed_rank_p,PASS
+replay:holm_p_within_outcome,PASS
+live_all:n,PASS
+live_all:friedman_chi2,PASS
+live_all:friedman_p,PASS
+live_all:kendall_W,PASS
+live_all:n,PASS
+live_all:mean,PASS
+live_all:bootstrap_low,PASS
+live_all:bootstrap_high,PASS
+live_all:signed_rank_p,PASS
+live_all:holm_p_within_outcome,PASS
+live_task_questionnaire:n,PASS
+live_task_questionnaire:friedman_chi2,PASS
+live_task_questionnaire:friedman_p,PASS
+live_task_questionnaire:kendall_W,PASS
+live_task_questionnaire:n,PASS
+live_task_questionnaire:mean,PASS
+live_task_questionnaire:bootstrap_low,PASS
+live_task_questionnaire:bootstrap_high,PASS
+live_task_questionnaire:signed_rank_p,PASS
+live_task_questionnaire:holm_p_within_outcome,PASS
+frozen model transfer:participants,PASS
+frozen model transfer:total_targets,PASS
+frozen model transfer:positive_targets,PASS
+frozen model transfer:mae_ms,PASS
+frozen model transfer:mean_ap,PASS
+frozen model transfer:participants_with_ap,PASS
+GBDT minus TCN H5:n,PASS
+GBDT minus TCN H5:mean,PASS
+GBDT minus TCN H5:ci_t_low,PASS
+GBDT minus TCN H5:ci_t_high,PASS
+nine-outcome correction,PASS
+controller:predictive_policy_cuts,PASS
+controller:forecast_triggered_cuts,PASS
+controller:fallback_cuts,PASS
+controller:matched_forecast_trials,PASS
+controller:earlier,PASS
+controller:later,PASS
+controller:unmatched_forecast_trials,PASS
+controller:matched_fallback_trials,PASS
+controller:same_pose_fallback_trials,PASS
+controller:different_pose_fallback_trials,PASS
+controller:observed_expensive_job_after_forecast_cut,PASS
+controller:no_observed_expensive_job,PASS
+controller:reference_exceeds5_in_next5,PASS
+median forecast lead,PASS
+predictive_tcn:calls,PASS
+predictive_tcn:outer inference ms,PASS
+predictive_tcn:maximum inference ms,PASS
+predictive_tcn:terminal-inclusive poses,PASS
+reactive_tcn_shadow:calls,PASS
+reactive_tcn_shadow:outer inference ms,PASS
+reactive_tcn_shadow:maximum inference ms,PASS
+reactive_tcn_shadow:terminal-inclusive poses,PASS
+live forecast cuts,PASS
+live fallback cuts,PASS
+illustration:source_time_lead_ms,PASS
+illustration:predictive_cut_forecast_h5_ms,PASS
+illustration:predictive_cut_previous_fine_ms,PASS
+illustration:fixed_fine_work_at_exact_h5_ms,PASS

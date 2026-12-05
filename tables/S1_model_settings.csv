@@ -1,0 +1,22 @@
+setting,value
+TCN layers,4
+TCN width,32
+Kernel size,3
+Dilations,"1, 2, 4, 8"
+History buffer,32
+Receptive field,31
+Learned parameters,12194
+JSON asset bytes,253967
+Epochs,25
+Optimizer,Adam
+Learning rate,0.001
+Batch size,256
+Development seed,4103
+GBDT estimators,160
+GBDT depth,3
+GBDT learning rate,0.05
+GBDT minimum leaf size,20
+Geometry-tree depth,3
+H1 target,work at exactly t+1
+H5 target,work at exactly t+5
+Participant data used for fitting,False

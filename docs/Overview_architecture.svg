@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg content="&lt;mxfile host=&quot;app.diagrams.net&quot; modified=&quot;2026-12-03T00:00:00.000Z&quot; agent=&quot;Reproducible scientific figure generator&quot; version=&quot;26.0.0&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;final-study-architecture&quot; name=&quot;Control architecture and evaluation&quot;&gt;&lt;mxGraphModel dx=&quot;1440&quot; dy=&quot;1100&quot; grid=&quot;0&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;1440&quot; pageHeight=&quot;1100&quot; math=&quot;0&quot; shadow=&quot;0&quot; background=&quot;#ffffff&quot;&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot; /&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;&lt;mxCell id=&quot;panel_a&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#F8FAFC;strokeColor=#CBD5DF;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;20&quot; y=&quot;20&quot; width=&quot;1400&quot; height=&quot;750&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;panel_b&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#F8FAFC;strokeColor=#CBD5DF;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;20&quot; y=&quot;790&quot; width=&quot;1400&quot; height=&quot;290&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;context&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;Observe + validate&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Object pose / motion&amp;lt;br&amp;gt;Authored geometry&amp;lt;br&amp;gt;Causal features&amp;lt;br&amp;gt;Protected pose /&amp;lt;br&amp;gt;preview checks&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DDECF8;strokeColor=#5D85AA;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;50&quot; y=&quot;200&quot; width=&quot;250&quot; height=&quot;240&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;decision_boundary&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#F3F0F8;strokeColor=#8B75A6;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;345&quot; y=&quot;105&quot; width=&quot;465&quot; height=&quot;475&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;tcn&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:23px&amp;quot;&amp;gt;Frozen causal TCN&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;32-frame history; H1 / H5 forecasts&amp;lt;br&amp;gt;Predictive / shadow; only while fine&amp;lt;br&amp;gt;Mean inference: 0.53 ms per call&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#EBE5F5;strokeColor=#8B75A6;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;365&quot; y=&quot;165&quot; width=&quot;425&quot; height=&quot;130&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;policy&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:23px&amp;quot;&amp;gt;Search-detail policy&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Fixed fine: no adaptation&amp;lt;br&amp;gt;Reactive: past fine work &amp;amp;gt; 5 ms&amp;lt;br&amp;gt;Predictive: reactive fallback OR&amp;lt;br&amp;gt;H5 ≥ 4.90 ms&amp;lt;br&amp;gt;Shadow: forecasts computed;&amp;lt;br&amp;gt;reactive decisions&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=white;strokeColor=#8B75A6;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;365&quot; y=&quot;335&quot; width=&quot;425&quot; height=&quot;230&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;search_boundary&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFAF1;strokeColor=#C79A44;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;855&quot; y=&quot;105&quot; width=&quot;300&quot; height=&quot;475&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;search&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;Clearance guidance&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Landing + route search&amp;lt;br&amp;gt;&amp;amp;#160;&amp;lt;br&amp;gt;Fine:&amp;lt;br&amp;gt;577 possible endpoints&amp;lt;br&amp;gt;8 path samples&amp;lt;br&amp;gt;&amp;amp;#160;&amp;lt;br&amp;gt;Coarse:&amp;lt;br&amp;gt;145 possible endpoints&amp;lt;br&amp;gt;4 path samples&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFF0D7;strokeColor=#C79A44;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;875&quot; y=&quot;165&quot; width=&quot;260&quot; height=&quot;340&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;display&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;Guidance&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Placement and&amp;lt;br&amp;gt;route preview&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DDECF8;strokeColor=#5D85AA;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1200&quot; y=&quot;195&quot; width=&quot;190&quot; height=&quot;150&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;interval&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;Timing log&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Following app&amp;lt;br&amp;gt;update interval&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#EEF2F6;strokeColor=#91A1AF;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1200&quot; y=&quot;410&quot; width=&quot;190&quot; height=&quot;125&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;past&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;Previous fine work&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Fine-job duration&amp;lt;br&amp;gt;+ app update interval&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#EEF2F6;strokeColor=#91A1AF;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;50&quot; y=&quot;515&quot; width=&quot;250&quot; height=&quot;105&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;release&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;On release&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Mandatory placement&amp;lt;br&amp;gt;validation retained&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#E2F1E9;strokeColor=#6A9C80;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;50&quot; y=&quot;640&quot; width=&quot;250&quot; height=&quot;105&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;participants&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;12 participants&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Two authored layouts&amp;lt;br&amp;gt;Practice + neutral&amp;lt;br&amp;gt;motion recording&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DDECF8;strokeColor=#5D85AA;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;50&quot; y=&quot;870&quot; width=&quot;230&quot; height=&quot;150&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;live&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;Live blocks&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;3 counterbalanced policies&amp;lt;br&amp;gt;75 s initiation window&amp;lt;br&amp;gt;Task outcomes + workload&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#E2F1E9;strokeColor=#6A9C80;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;315&quot; y=&quot;870&quot; width=&quot;315&quot; height=&quot;150&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;replay&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;Matched-motion replay&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;31 motions x 4 policies&amp;lt;br&amp;gt;x 3 repeats = 372 trials&amp;lt;br&amp;gt;Same poses, one per update&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#EBE5F5;strokeColor=#8B75A6;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;665&quot; y=&quot;870&quot; width=&quot;330&quot; height=&quot;150&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;analysis&quot; value=&quot;&amp;lt;b style=&amp;quot;font-size:22px&amp;quot;&amp;gt;Participant-level analysis&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:21px&amp;quot;&amp;gt;Primary: fine-mode share&amp;lt;br&amp;gt;and successful placements&amp;lt;br&amp;gt;Secondary: timing&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DDECF8;strokeColor=#5D85AA;strokeWidth=1.5;fontFamily=Arial;fontColor=#193147;fontSize=21;align=center;verticalAlign=middle;spacing=10;dashed=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1040&quot; y=&quot;870&quot; width=&quot;350&quot; height=&quot;150&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;context_to_tcn&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#517B9E;strokeWidth=2;dashed=0;exitX=1.0;exitY=0.2708333333333333;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;context&quot; target=&quot;tcn&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;&lt;mxPoint x=&quot;330&quot; y=&quot;265&quot; /&gt;&lt;mxPoint x=&quot;330&quot; y=&quot;230&quot; /&gt;&lt;/Array&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;tcn_to_policy&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#7C629A;strokeWidth=2;dashed=0;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;tcn&quot; target=&quot;policy&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;policy_to_search&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#815B17;strokeWidth=2;dashed=0;exitX=1.0;exitY=0.5217391304347826;exitPerimeter=0;entryX=0.0;entryY=0.8529411764705882;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;policy&quot; target=&quot;search&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;search_to_display&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#517B9E;strokeWidth=2;dashed=0;exitX=1.0;exitY=0.3088235294117647;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;search&quot; target=&quot;display&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;search_to_interval&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#526576;strokeWidth=2;dashed=1;exitX=1.0;exitY=0.7205882352941176;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;search&quot; target=&quot;interval&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;&lt;mxPoint x=&quot;1180&quot; y=&quot;410&quot; /&gt;&lt;mxPoint x=&quot;1180&quot; y=&quot;472.5&quot; /&gt;&lt;/Array&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;context_to_release&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#54826A;strokeWidth=2;dashed=0;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;context&quot; target=&quot;release&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;&lt;mxPoint x=&quot;35&quot; y=&quot;320&quot; /&gt;&lt;mxPoint x=&quot;35&quot; y=&quot;692.5&quot; /&gt;&lt;/Array&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;search_feedback&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#526576;strokeWidth=2;dashed=1;exitX=1.0;exitY=0.9264705882352942;exitPerimeter=0;entryX=1.0;entryY=0.8095238095238095;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;search&quot; target=&quot;past&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;&lt;mxPoint x=&quot;1175&quot; y=&quot;480&quot; /&gt;&lt;mxPoint x=&quot;1175&quot; y=&quot;600&quot; /&gt;&lt;/Array&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;past_to_policy&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#526576;strokeWidth=2;dashed=1;exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;past&quot; target=&quot;policy&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;&lt;mxPoint x=&quot;175&quot; y=&quot;490&quot; /&gt;&lt;mxPoint x=&quot;330&quot; y=&quot;490&quot; /&gt;&lt;mxPoint x=&quot;330&quot; y=&quot;590&quot; /&gt;&lt;mxPoint x=&quot;577.5&quot; y=&quot;590&quot; /&gt;&lt;/Array&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;past_to_features&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#526576;strokeWidth=2;dashed=1;exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;past&quot; target=&quot;context&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;p_to_live&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#526576;strokeWidth=2;dashed=0;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;participants&quot; target=&quot;live&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;live_to_replay&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#526576;strokeWidth=2;dashed=0;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;live&quot; target=&quot;replay&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;replay_to_analysis&quot; style=&quot;edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#526576;strokeWidth=2;dashed=0;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;replay&quot; target=&quot;analysis&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;panel_a_title&quot; value=&quot;a  On-device control and measurement boundaries&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=26;fontColor=#16344F;fontStyle=1;align=left;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;50&quot; y=&quot;40&quot; width=&quot;1340&quot; height=&quot;38&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;decision_label&quot; value=&quot;Decision time (includes inference)&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontColor=#5C477B;fontStyle=1;align=center;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;360&quot; y=&quot;117&quot; width=&quot;435&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;search_label&quot; value=&quot;Timed optional search&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontColor=#815B17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;865&quot; y=&quot;117&quot; width=&quot;280&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;timer_exclusion&quot; value=&quot;Excludes features,&amp;#10;checks and inference&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=21;fontColor=#815B17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;865&quot; y=&quot;520&quot; width=&quot;280&quot; height=&quot;52&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;forecast_label&quot; value=&quot;H5 forecast&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=21;fontColor=#5C477B;fontStyle=0;align=left;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;590&quot; y=&quot;300&quot; width=&quot;180&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;mode_label&quot; value=&quot;mode&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=21;fontColor=#815B17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;797&quot; y=&quot;413&quot; width=&quot;70&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;feedback_label&quot; value=&quot;Fine-job work is available at the next update&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=21;fontColor=#526576;fontStyle=0;align=center;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;365&quot; y=&quot;612&quot; width=&quot;755&quot; height=&quot;32&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;history_label&quot; value=&quot;history&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=21;fontColor=#526576;fontStyle=0;align=left;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;185&quot; y=&quot;451&quot; width=&quot;130&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;latch_note&quot; value=&quot;Coarse is retained until release.&amp;#10;The next grab resets the policy to fine.&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontColor=#193147;fontStyle=0;align=center;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;365&quot; y=&quot;676&quot; width=&quot;1025&quot; height=&quot;60&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;panel_b_title&quot; value=&quot;b  Independent-user evaluation&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=26;fontColor=#16344F;fontStyle=1;align=left;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;50&quot; y=&quot;810&quot; width=&quot;1340&quot; height=&quot;36&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;replay_policies&quot; value=&quot;Replay: fixed fine  |  reactive  |  reactive + TCN shadow  |  predictive TCN&quot; style=&quot;text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Arial;fontSize=21;fontColor=#193147;fontStyle=0;align=center;verticalAlign=middle;spacing=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;50&quot; y=&quot;1035&quot; width=&quot;1340&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;" xmlns:xlink="http://www.w3.org/1999/xlink" width="1036.8pt" height="792pt" viewBox="0 0 1036.8 792" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T15:47:40.093601</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 792 
+L 1036.8 792 
+L 1036.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.92 14.4 
+L 1010.88 14.4 
+Q 1022.4 14.4 1022.4 25.92 
+L 1022.4 542.88 
+Q 1022.4 554.4 1010.88 554.4 
+L 25.92 554.4 
+Q 14.4 554.4 14.4 542.88 
+L 14.4 25.92 
+Q 14.4 14.4 25.92 14.4 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #f8fafc; stroke: #cbd5df; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 25.92 568.8 
+L 1010.88 568.8 
+Q 1022.4 568.8 1022.4 580.32 
+L 1022.4 766.08 
+Q 1022.4 777.6 1010.88 777.6 
+L 25.92 777.6 
+Q 14.4 777.6 14.4 766.08 
+L 14.4 580.32 
+Q 14.4 568.8 25.92 568.8 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #f8fafc; stroke: #cbd5df; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 257.04 75.6 
+L 574.56 75.6 
+Q 583.2 75.6 583.2 84.24 
+L 583.2 408.96 
+Q 583.2 417.6 574.56 417.6 
+L 257.04 417.6 
+Q 248.4 417.6 248.4 408.96 
+L 248.4 84.24 
+Q 248.4 75.6 257.04 75.6 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #f3f0f8; stroke-dasharray: 5.75,4.6; stroke-dashoffset: 0; stroke: #8b75a6; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 624.24 75.6 
+L 822.96 75.6 
+Q 831.6 75.6 831.6 84.24 
+L 831.6 408.96 
+Q 831.6 417.6 822.96 417.6 
+L 624.24 417.6 
+Q 615.6 417.6 615.6 408.96 
+L 615.6 84.24 
+Q 615.6 75.6 624.24 75.6 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #fffaf1; stroke-dasharray: 5.75,4.6; stroke-dashoffset: 0; stroke: #c79a44; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 216 190.8 
+L 237.6 190.8 
+L 237.6 165.6 
+L 262.8 165.6 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke: #517b9e; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 415.8 212.4 
+L 415.8 241.2 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke: #7c629a; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 568.8 327.6 
+L 630 327.6 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke: #815b17; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 817.2 194.4 
+L 864 194.4 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke: #517b9e; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 817.2 295.2 
+L 849.6 295.2 
+L 849.6 340.2 
+L 864 340.2 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke-dasharray: 7.25,5.8; stroke-dashoffset: 0; stroke: #526576; stroke-width: 1.45"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 36 230.4 
+L 25.2 230.4 
+L 25.2 498.6 
+L 36 498.6 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke: #54826a; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 817.2 345.6 
+L 846 345.6 
+L 846 432 
+L 216 432 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke-dasharray: 7.25,5.8; stroke-dashoffset: 0; stroke: #526576; stroke-width: 1.45"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 126 370.8 
+L 126 352.8 
+L 237.6 352.8 
+L 237.6 424.8 
+L 415.8 424.8 
+L 415.8 406.8 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke-dasharray: 7.25,5.8; stroke-dashoffset: 0; stroke: #526576; stroke-width: 1.45"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 126 370.8 
+L 126 316.8 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke-dasharray: 7.25,5.8; stroke-dashoffset: 0; stroke: #526576; stroke-width: 1.45"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 201.6 680.4 
+L 226.8 680.4 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke: #526576; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 453.6 680.4 
+L 478.8 680.4 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke: #526576; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 716.4 680.4 
+L 748.8 680.4 
+" clip-path="url(#pba91cef53b)" style="fill: none; stroke: #526576; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 44.64 144 
+L 207.36 144 
+Q 216 144 216 152.64 
+L 216 308.16 
+Q 216 316.8 207.36 316.8 
+L 44.64 316.8 
+Q 36 316.8 36 308.16 
+L 36 152.64 
+Q 36 144 44.64 144 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #ddecf8; stroke: #5d85aa; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 271.44 118.8 
+L 560.16 118.8 
+Q 568.8 118.8 568.8 127.44 
+L 568.8 203.76 
+Q 568.8 212.4 560.16 212.4 
+L 271.44 212.4 
+Q 262.8 212.4 262.8 203.76 
+L 262.8 127.44 
+Q 262.8 118.8 271.44 118.8 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #ebe5f5; stroke: #8b75a6; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 271.44 241.2 
+L 560.16 241.2 
+Q 568.8 241.2 568.8 249.84 
+L 568.8 398.16 
+Q 568.8 406.8 560.16 406.8 
+L 271.44 406.8 
+Q 262.8 406.8 262.8 398.16 
+L 262.8 249.84 
+Q 262.8 241.2 271.44 241.2 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #ffffff; stroke: #8b75a6; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 638.64 118.8 
+L 808.56 118.8 
+Q 817.2 118.8 817.2 127.44 
+L 817.2 354.96 
+Q 817.2 363.6 808.56 363.6 
+L 638.64 363.6 
+Q 630 363.6 630 354.96 
+L 630 127.44 
+Q 630 118.8 638.64 118.8 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #fff0d7; stroke: #c79a44; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 872.64 140.4 
+L 992.16 140.4 
+Q 1000.8 140.4 1000.8 149.04 
+L 1000.8 239.76 
+Q 1000.8 248.4 992.16 248.4 
+L 872.64 248.4 
+Q 864 248.4 864 239.76 
+L 864 149.04 
+Q 864 140.4 872.64 140.4 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #ddecf8; stroke: #5d85aa; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 872.64 295.2 
+L 992.16 295.2 
+Q 1000.8 295.2 1000.8 303.84 
+L 1000.8 376.56 
+Q 1000.8 385.2 992.16 385.2 
+L 872.64 385.2 
+Q 864 385.2 864 376.56 
+L 864 303.84 
+Q 864 295.2 872.64 295.2 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #eef2f6; stroke: #91a1af; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 44.64 370.8 
+L 207.36 370.8 
+Q 216 370.8 216 379.44 
+L 216 437.76 
+Q 216 446.4 207.36 446.4 
+L 44.64 446.4 
+Q 36 446.4 36 437.76 
+L 36 379.44 
+Q 36 370.8 44.64 370.8 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #eef2f6; stroke: #91a1af; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 44.64 460.8 
+L 207.36 460.8 
+Q 216 460.8 216 469.44 
+L 216 527.76 
+Q 216 536.4 207.36 536.4 
+L 44.64 536.4 
+Q 36 536.4 36 527.76 
+L 36 469.44 
+Q 36 460.8 44.64 460.8 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #e2f1e9; stroke: #6a9c80; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 44.64 626.4 
+L 192.96 626.4 
+Q 201.6 626.4 201.6 635.04 
+L 201.6 725.76 
+Q 201.6 734.4 192.96 734.4 
+L 44.64 734.4 
+Q 36 734.4 36 725.76 
+L 36 635.04 
+Q 36 626.4 44.64 626.4 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #ddecf8; stroke: #5d85aa; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 235.44 626.4 
+L 444.96 626.4 
+Q 453.6 626.4 453.6 635.04 
+L 453.6 725.76 
+Q 453.6 734.4 444.96 734.4 
+L 235.44 734.4 
+Q 226.8 734.4 226.8 725.76 
+L 226.8 635.04 
+Q 226.8 626.4 235.44 626.4 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #e2f1e9; stroke: #6a9c80; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 487.44 626.4 
+L 707.76 626.4 
+Q 716.4 626.4 716.4 635.04 
+L 716.4 725.76 
+Q 716.4 734.4 707.76 734.4 
+L 487.44 734.4 
+Q 478.8 734.4 478.8 725.76 
+L 478.8 635.04 
+Q 478.8 626.4 487.44 626.4 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #ebe5f5; stroke: #8b75a6; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 757.44 626.4 
+L 992.16 626.4 
+Q 1000.8 626.4 1000.8 635.04 
+L 1000.8 725.76 
+Q 1000.8 734.4 992.16 734.4 
+L 757.44 734.4 
+Q 748.8 734.4 748.8 725.76 
+L 748.8 635.04 
+Q 748.8 626.4 757.44 626.4 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #ddecf8; stroke: #5d85aa; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="126" y="181.31085" transform="rotate(-0 126 181.31085)">Observe + validate</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="207.500175" transform="rotate(-0 126 207.500175)">Object pose / motion</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="227.156175" transform="rotate(-0 126 227.156175)">Authored geometry</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="246.812175" transform="rotate(-0 126 246.812175)">Causal features</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="266.468175" transform="rotate(-0 126 266.468175)">Protected pose /</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="286.124175" transform="rotate(-0 126 286.124175)">preview checks</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #193147; font: 700 16.56px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="136.365525" transform="rotate(-0 415.8 136.365525)">Frozen causal TCN</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="162.716175" transform="rotate(-0 415.8 162.716175)">32-frame history; H1 / H5 forecasts</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="182.372175" transform="rotate(-0 415.8 182.372175)">Predictive / shadow; only while fine</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="202.028175" transform="rotate(-0 415.8 202.028175)">Mean inference: 0.53 ms per call</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #193147; font: 700 16.56px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="265.216837" transform="rotate(-0 415.8 265.216837)">Search-detail policy</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="291.632175" transform="rotate(-0 415.8 291.632175)">Fixed fine: no adaptation</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="311.288175" transform="rotate(-0 415.8 311.288175)">Reactive: past fine work &gt; 5 ms</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="330.944175" transform="rotate(-0 415.8 330.944175)">Predictive: reactive fallback OR</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="350.600175" transform="rotate(-0 415.8 350.600175)">H5 ≥ 4.90 ms</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="370.256175" transform="rotate(-0 415.8 370.256175)">Shadow: forecasts computed;</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="389.912175" transform="rotate(-0 415.8 389.912175)">reactive decisions</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="152.736975" transform="rotate(-0 723.6 152.736975)">Clearance guidance</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="178.988175" transform="rotate(-0 723.6 178.988175)">Landing + route search</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="218.300175" transform="rotate(-0 723.6 218.300175)">Fine:</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="237.956175" transform="rotate(-0 723.6 237.956175)">577 possible endpoints</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="257.612175" transform="rotate(-0 723.6 257.612175)">8 path samples</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="296.924175" transform="rotate(-0 723.6 296.924175)">Coarse:</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="316.580175" transform="rotate(-0 723.6 316.580175)">145 possible endpoints</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="336.236175" transform="rotate(-0 723.6 336.236175)">4 path samples</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="932.4" y="174.79485" transform="rotate(-0 932.4 174.79485)">Guidance</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="932.4" y="200.984175" transform="rotate(-0 932.4 200.984175)">Placement and</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="932.4" y="220.640175" transform="rotate(-0 932.4 220.640175)">route preview</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="932.4" y="320.532975" transform="rotate(-0 932.4 320.532975)">Timing log</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="932.4" y="346.784175" transform="rotate(-0 932.4 346.784175)">Following app</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="932.4" y="366.440175" transform="rotate(-0 932.4 366.440175)">update interval</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="126" y="388.99485" transform="rotate(-0 126 388.99485)">Previous fine work</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="415.184175" transform="rotate(-0 126 415.184175)">Fine-job duration</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="434.840175" transform="rotate(-0 126 434.840175)">+ app update interval</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="126" y="478.99485" transform="rotate(-0 126 478.99485)">On release</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="505.184175" transform="rotate(-0 126 505.184175)">Mandatory placement</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="126" y="524.840175" transform="rotate(-0 126 524.840175)">validation retained</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="118.8" y="650.96685" transform="rotate(-0 118.8 650.96685)">12 participants</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="118.8" y="677.156175" transform="rotate(-0 118.8 677.156175)">Two authored layouts</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="118.8" y="696.812175" transform="rotate(-0 118.8 696.812175)">Practice + neutral</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="118.8" y="716.468175" transform="rotate(-0 118.8 716.468175)">motion recording</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="340.2" y="650.96685" transform="rotate(-0 340.2 650.96685)">Live blocks</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="340.2" y="677.156175" transform="rotate(-0 340.2 677.156175)">3 counterbalanced policies</text>
+   </g>
+   <g id="text_44">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="340.2" y="696.812175" transform="rotate(-0 340.2 696.812175)">75 s initiation window</text>
+   </g>
+   <g id="text_45">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="340.2" y="716.468175" transform="rotate(-0 340.2 716.468175)">Task outcomes + workload</text>
+   </g>
+   <g id="text_46">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="597.6" y="650.904975" transform="rotate(-0 597.6 650.904975)">Matched-motion replay</text>
+   </g>
+   <g id="text_47">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="597.6" y="677.156175" transform="rotate(-0 597.6 677.156175)">31 motions x 4 policies</text>
+   </g>
+   <g id="text_48">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="597.6" y="696.812175" transform="rotate(-0 597.6 696.812175)">x 3 repeats = 372 trials</text>
+   </g>
+   <g id="text_49">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="597.6" y="716.468175" transform="rotate(-0 597.6 716.468175)">Same poses, one per update</text>
+   </g>
+   <g id="text_50">
+    <text style="fill: #193147; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="874.8" y="650.904975" transform="rotate(-0 874.8 650.904975)">Participant-level analysis</text>
+   </g>
+   <g id="text_51">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="874.8" y="677.156175" transform="rotate(-0 874.8 677.156175)">Primary: fine-mode share</text>
+   </g>
+   <g id="text_52">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="874.8" y="696.812175" transform="rotate(-0 874.8 696.812175)">and successful placements</text>
+   </g>
+   <g id="text_53">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="874.8" y="716.468175" transform="rotate(-0 874.8 716.468175)">Secondary: timing</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 262.8 165.6 
+L 254.88 162.36 
+L 254.88 168.84 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #517b9e"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 415.8 241.2 
+L 419.04 233.28 
+L 412.56 233.28 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #7c629a"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 630 327.6 
+L 622.08 324.36 
+L 622.08 330.84 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #815b17"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 864 194.4 
+L 856.08 191.16 
+L 856.08 197.64 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #517b9e"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 864 340.2 
+L 856.08 336.96 
+L 856.08 343.44 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #526576"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 36 498.6 
+L 28.08 495.36 
+L 28.08 501.84 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #54826a"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 216 432 
+L 223.92 435.24 
+L 223.92 428.76 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #526576"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 415.8 406.8 
+L 412.56 414.72 
+L 419.04 414.72 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #526576"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 126 316.8 
+L 122.76 324.72 
+L 129.24 324.72 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #526576"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 226.8 680.4 
+L 218.88 677.16 
+L 218.88 683.64 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #526576"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 478.8 680.4 
+L 470.88 677.16 
+L 470.88 683.64 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #526576"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 748.8 680.4 
+L 740.88 677.16 
+L 740.88 683.64 
+z
+" clip-path="url(#pba91cef53b)" style="fill: #526576"/>
+   </g>
+   <g id="text_54">
+    <text style="fill: #16344f; font: 700 18.72px 'DejaVu Sans'; text-anchor: start" x="36" y="47.64555" transform="rotate(-0 36 47.64555)">a  On-device control and measurement boundaries</text>
+   </g>
+   <g id="text_55">
+    <text style="fill: #5c477b; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="415.8" y="99.41085" transform="rotate(-0 415.8 99.41085)">Decision time (includes inference)</text>
+   </g>
+   <g id="text_56">
+    <text style="fill: #815b17; font: 700 15.84px 'DejaVu Sans'; text-anchor: middle" x="723.6" y="99.41085" transform="rotate(-0 723.6 99.41085)">Timed optional search</text>
+   </g>
+   <g id="text_57">
+    <text style="fill: #815b17; font: 15.12px 'DejaVu Sans'" transform="translate(654.009019 388.826629)">Excludes features,</text>
+    <text style="fill: #815b17; font: 15.12px 'DejaVu Sans'" transform="translate(643.1049 405.757721)">checks and inference</text>
+   </g>
+   <g id="text_58">
+    <text style="fill: #5c477b; font: 15.12px 'DejaVu Sans'; text-anchor: start" x="424.8" y="230.972175" transform="rotate(-0 424.8 230.972175)">H5 forecast</text>
+   </g>
+   <g id="text_59">
+    <text style="fill: #815b17; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="599.04" y="312.332175" transform="rotate(-0 599.04 312.332175)">mode</text>
+   </g>
+   <g id="text_60">
+    <text style="fill: #526576; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="534.6" y="456.332175" transform="rotate(-0 534.6 456.332175)">Fine-job work is available at the next update</text>
+   </g>
+   <g id="text_61">
+    <text style="fill: #526576; font: 15.12px 'DejaVu Sans'; text-anchor: start" x="133.2" y="339.692175" transform="rotate(-0 133.2 339.692175)">history</text>
+   </g>
+   <g id="text_62">
+    <text style="fill: #193147; font: 15.84px 'DejaVu Sans'" transform="translate(505.952437 503.822182)">Coarse is retained until release.</text>
+    <text style="fill: #193147; font: 15.84px 'DejaVu Sans'" transform="translate(477.8946 521.559517)">The next grab resets the policy to fine.</text>
+   </g>
+   <g id="text_63">
+    <text style="fill: #16344f; font: 700 18.72px 'DejaVu Sans'; text-anchor: start" x="36" y="601.32555" transform="rotate(-0 36 601.32555)">b  Independent-user evaluation</text>
+   </g>
+   <g id="text_64">
+    <text style="fill: #193147; font: 15.12px 'DejaVu Sans'; text-anchor: middle" x="518.4" y="759.994987" transform="rotate(-0 518.4 759.994987)">Replay: fixed fine  |  reactive  |  reactive + TCN shadow  |  predictive TCN</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pba91cef53b">
+   <rect x="0" y="0" width="1036.8" height="792"/>
+  </clipPath>
+ </defs>
+</svg>

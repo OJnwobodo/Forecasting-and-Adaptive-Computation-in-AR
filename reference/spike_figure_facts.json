@@ -1,0 +1,20 @@
+{
+  "participant_code": "P007",
+  "trace_id": "N02",
+  "repetition": 2,
+  "layout": "L1",
+  "predictive_cut_source_s": 0.1973270769999999,
+  "reactive_cut_source_s": 0.2664443,
+  "source_time_lead_ms": 69.11722300000011,
+  "predictive_cut_forecast_h5_ms": 9.508887,
+  "predictive_cut_previous_fine_ms": 0.4867,
+  "fixed_fine_work_at_exact_h5_ms": 12.4216,
+  "fixed_fine_h5_source_s": 0.2830448749999999,
+  "reactive_cut_previous_fine_ms": 6.4459,
+  "display_window_s": [
+    0.0,
+    0.6164443
+  ],
+  "row_count": 852,
+  "quality_checks": "source alignment, latching, thresholds, cut causes, exact-H5 reference, data hash: PASS"
+}

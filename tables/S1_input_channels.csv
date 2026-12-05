@@ -1,0 +1,30 @@
+index,channel,role
+0,service_mode,current context
+1,route_samples,current context
+2,route_possible_candidates,current context
+3,object_size_x,current context
+4,object_size_y,current context
+5,object_size_z,current context
+6,local_pose_x,current context
+7,local_pose_y,current context
+8,local_pose_z,current context
+9,yaw_deg,current context
+10,local_velocity_x,current context
+11,local_velocity_z,current context
+12,local_predicted_x,current context
+13,local_predicted_z,current context
+14,block_speed_mps,current context
+15,head_speed_mps,current context
+16,head_angular_dps,current context
+17,nearby_blockers,current context
+18,geometry_triangles,current context
+19,active_obstacles,current context
+20,nearest_obstacle_m,current context
+21,ahead_obstacle_m,current context
+22,ahead_obstacles,current context
+23,current_projection_valid,current context
+24,since_grab_s,current context
+25,past_search_ms,causal history or availability
+26,past_frame_interval_ms,causal history or availability
+27,past_available,causal history or availability
+28,history_observed,causal history or availability

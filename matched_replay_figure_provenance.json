@@ -1,0 +1,14 @@
+{
+  "source": "results/replay_participant_condition.csv",
+  "source_sha256": "81d6ed8608c8b241f8d455dc9ac1a1b6e3acb32b945f318d843f0873fba8c595",
+  "participant_n": 12,
+  "traces": 31,
+  "repetitions_per_policy": 3,
+  "trials_per_policy": 93,
+  "nested_aggregation_independently_verified": true,
+  "absolute_condition_intervals": "percentile participant bootstrap",
+  "resamples": 10000,
+  "seed": 20261125,
+  "primary_tests_or_outcome_definitions_changed": false,
+  "fine_share_is_source_time_weighted_not_pose_count": true
+}

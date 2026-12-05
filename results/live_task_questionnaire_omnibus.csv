@@ -1,0 +1,11 @@
+population,metric,n,friedman_chi2,friedman_p,kendall_W,analysis_status
+live_task_questionnaire,successful_placements,12,0.3499999999999886,0.8394570207692121,0.014583333333332858,additional exploratory comparison
+live_task_questionnaire,raw_tlx_mean,12,0.13043478260869565,0.9368637752000993,0.005434782608695652,additional exploratory comparison
+live_task_questionnaire,mental_demand,12,0.6428571428571429,0.7251124219221319,0.026785714285714288,additional exploratory comparison
+live_task_questionnaire,physical_demand,12,0.07407407407405724,0.9636404443012944,0.0030864197530857183,additional exploratory comparison
+live_task_questionnaire,time_pressure,12,6.166666666666667,0.04580631417262146,0.2569444444444445,additional exploratory comparison
+live_task_questionnaire,performance_higher_worse,12,2.0,0.36787944117144245,0.08333333333333333,additional exploratory comparison
+live_task_questionnaire,effort,12,1.8666666666666516,0.39324072086860107,0.07777777777777715,additional exploratory comparison
+live_task_questionnaire,frustration,12,0.07999999999998182,0.960789439152332,0.003333333333332576,additional exploratory comparison
+live_task_questionnaire,usefulness_1to7,12,0.09090909090907023,0.9555630362682942,0.0037878787878779263,additional exploratory comparison
+live_task_questionnaire,discomfort_0to10,12,2.714285714285682,0.25739514205257225,0.11309523809523675,additional exploratory comparison

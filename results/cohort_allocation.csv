@@ -1,0 +1,13 @@
+participant_code,assigned_layout,input_mode,live_position_1,live_position_2,live_position_3,eligible_traces
+P001,L0,far,fixed_fine,reactive,predictive_tcn,3
+P002,L0,far,predictive_tcn,reactive,fixed_fine,1
+P003,L1,near,fixed_fine,reactive,predictive_tcn,3
+P004,L0,far,reactive,fixed_fine,predictive_tcn,2
+P005,L1,near,reactive,predictive_tcn,fixed_fine,3
+P006,L1,near,predictive_tcn,reactive,fixed_fine,3
+P007,L1,far,fixed_fine,predictive_tcn,reactive,3
+P008,L1,far,predictive_tcn,fixed_fine,reactive,1
+P009,L0,near,predictive_tcn,fixed_fine,reactive,3
+P010,L1,near,reactive,fixed_fine,predictive_tcn,3
+P011,L0,near,fixed_fine,predictive_tcn,reactive,3
+P012,L0,near,reactive,predictive_tcn,fixed_fine,3

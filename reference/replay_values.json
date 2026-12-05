@@ -1,0 +1,30 @@
+{
+  "fixed_fine": {
+    "over18_mean_pct": 7.319604596282051,
+    "over18_sd_pct": 2.9698380256130936,
+    "over25_mean_pct": 3.1697760399702037,
+    "over25_sd_pct": 2.3819797395667988,
+    "fine_share_mean_pct": 100.0
+  },
+  "predictive_tcn": {
+    "over18_mean_pct": 3.488103000216539,
+    "over18_sd_pct": 1.3052837308052383,
+    "over25_mean_pct": 0.02354296866039599,
+    "over25_sd_pct": 0.04380744623447619,
+    "fine_share_mean_pct": 44.042413265138975
+  },
+  "reactive": {
+    "over18_mean_pct": 3.240972835755699,
+    "over18_sd_pct": 1.4720419070451563,
+    "over25_mean_pct": 0.10440034418147187,
+    "over25_sd_pct": 0.21124848998627055,
+    "fine_share_mean_pct": 48.1986067414149
+  },
+  "reactive_tcn_shadow": {
+    "over18_mean_pct": 2.957507009140022,
+    "over18_sd_pct": 1.188860439977692,
+    "over25_mean_pct": 0.12113742309845475,
+    "over25_sd_pct": 0.19866780593516983,
+    "fine_share_mean_pct": 47.70722405576472
+  }
+}
