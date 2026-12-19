@@ -1,0 +1,19 @@
+paper_label,section,output_stem,source_or_scope
+tab:replay,Adaptation and Matched-Replay Timing,outputs/tables/table_replay,embedded notebook code: cohort + embedded notebook code: paper.replay_results
+tab:live,Live Task Outcomes and Application Timing,outputs/tables/table_live,embedded notebook code: cohort + embedded notebook code: paper.live_results
+tab:forecast,Exploratory Transfer,outputs/tables/table_forecast,"embedded notebook code: forecast_evaluation; frozen inference, no training"
+tab:extension,Replay Extension Results,outputs/tables/table_extension,embedded notebook code: full_paper.extension; raw validated stable batch
+tab:search-intervals,Replay Extension Results,outputs/tables/table_search_intervals,raw fixed-fine nonterminal extension updates; pooled descriptive
+fig:primary,Planned Primary Comparisons,outputs/figs/02_preplanned_participant_effects,embedded notebook code: figures.primary_figure
+fig:replay-timing,Adaptation and Matched-Replay Timing,outputs/figs/01_matched_replay_timing_and_detail,embedded notebook code: replay_figure
+fig:spike-adaptation,Forecast-triggered switches,outputs/figs/07_spike_and_adaptation,embedded notebook code: spike_figure; post hoc P007/N02/repetition2
+fig:live-sensitivity,Live timing sensitivity,outputs/figs/live_timing_sensitivity,embedded notebook code: full_paper.live_plot
+fig:cost-accounting,Replay Extension Results,outputs/figs/extension_cost_accounting,embedded notebook code: full_paper.cost_plot
+primary:A,Planned Primary Comparisons,outputs/results/primary_comparisons,paired t; Holm2; bootstrap sensitivity seed20261125
+primary:B,Planned Primary Comparisons,outputs/results/primary_comparisons,paired t; Holm2; bootstrap sensitivity seed20261125
+influence/layout/position,Primary robustness,outputs/results/review/primary_descriptive_layout,descriptive diagnostics; all twelve retained
+raw/scored/assisted,Live outcomes,outputs/results/live_raw_scored_assisted,raw attempts; no imputation
+questionnaires,Live outcomes,outputs/results/questionnaire_nine_outcome_correction,nine-outcome exploratory Holm family
+frozen:H5,Forecast operating threshold,outputs/results/tcn_h5_frozen_threshold_intervals,defined ratios only; six precision/nine recall participants
+geometry,Replay Extension Results,outputs/results/geometry_reference_details,matched finite geometric audit; reference eligibility explicit
+counterfactuals,Counterfactual Results,outputs/results/counterfactual_paper_summary,fixed recorded costs; excludes timing and predictor overhead

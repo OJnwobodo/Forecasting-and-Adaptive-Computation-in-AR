@@ -1,0 +1,15 @@
+{
+  "schema": "s09_uploaded_recording_review_v1",
+  "recording_batch": "S09_20261207_163229_699",
+  "archive_sha256": "8a95eeab68a94e2379791e7d3440fa75060011dc899c187046c4236e9fd32bf1",
+  "raw_archive_modified": false,
+  "technical_integrity": "passed: exact input pack/protocol; 558 scheduled trials; 89190 poses; 88632 eligible intervals; 995 paired quality cases",
+  "operator_report": "User confirmed putting the headset on their head and removing it during the timing replay. Exact change times were not recorded.",
+  "observed_runtime": "Early first-repetition periods near 33 ms across all six policies; repetitions two and three predominantly near 16.7 ms.",
+  "causal_interpretation": "Wearing-state changes are a plausible runtime confound; their exact causal contribution cannot be identified from these logs.",
+  "timing_recommendation": "Retain this complete batch and repeat one full identical timing schedule under a constant worn/foreground/preview-closed condition. Do not select or repeat batches according to model benefit.",
+  "quality_recommendation": "Retain the complete separate route audit: 995 pairs, 1990 rows, zero incomplete references. No new audit is required on the evidence available.",
+  "original_study": "Original twelve-participant live data and original primary analyses remain unchanged.",
+  "analysis_status": "Full-batch results are diagnostics of the observed recording; they are not a clean stable-condition timing benchmark.",
+  "next_run": "Restart the same installed v2 app, close Device Portal live preview, mark preview closed, select START TIMING (not RESUME TIMING), and keep the headset worn with the app active until TIMING SAVED. Preserve both batches. Do not retune or redeploy."
+}
