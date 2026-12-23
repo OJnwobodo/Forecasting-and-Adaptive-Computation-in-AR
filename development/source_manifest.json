@@ -1,0 +1,98 @@
+{
+  "schema": "forecaster_development_provenance_v1",
+  "description": "Archived development scripts, raw inputs and output hashes from the original S05 experiment.",
+  "original_files": [
+    {
+      "path": "reference_code/train_s05_h1_h5.py",
+      "original_relative_path": "model_development/reference_code/train_s05_h1_h5.py",
+      "sha256": "8c4d711cbf89a2b684a0bafb7cb994ab0f562c812841c6ad54e5b62ed96d6771",
+      "freeze_field": "script_sha256",
+      "preserved_bytes": true
+    },
+    {
+      "path": "reference_code/audit_s05_reference.py",
+      "original_relative_path": "model_development/reference_code/audit_s05_reference.py",
+      "sha256": "518c88c3cc5be48b37aba11687a19c00d2380bd03d3e932a15a48fe946476cd8",
+      "freeze_field": "audit_helper_sha256",
+      "preserved_bytes": true
+    },
+    {
+      "path": "reference_code/export_s05_tcn_candidate.py",
+      "original_relative_path": "model_development/reference_code/export_s05_tcn_candidate.py",
+      "sha256": "99b34b10572746bd5b824097df704e5e8b120a7a9502c7e0a98f6c58a492d4c4",
+      "freeze_field": null,
+      "preserved_bytes": true
+    },
+    {
+      "path": "evaluation_plan.json",
+      "original_relative_path": "model_development/evaluation_plan.json",
+      "sha256": "861e74c7f9c4ca75f2ce74c7e5ad3052ca6b518b9139b1e8f51ae36109a6208f",
+      "freeze_field": "plan_sha256",
+      "preserved_bytes": true
+    },
+    {
+      "path": "validation_candidates.json",
+      "original_relative_path": "model_development/validation_candidates.json",
+      "sha256": "b959ee18a207dd3bc8b03fb010e402f43dce61daa5d2388b14322c902510daf5",
+      "freeze_field": null,
+      "preserved_bytes": true
+    }
+  ],
+  "canonical_freeze": "../data/model_development/selection_freeze.json",
+  "training_recordings_included": true,
+  "independent_user_data_used_for_training": false,
+  "recordings_sha256": {
+    "S05_ClearanceDemand_WSAPlayerARM_20261122_235652_744_frames.csv": "4a29fce8cb5b91725787eb6ee073ef732dcc902e28e3c51f307050c623d3716a",
+    "S05_ClearanceDemand_WSAPlayerARM_20261122_235652_744_summary.txt": "70d8d2d8c736865e8894feecb48a500f84e743125f4411bd0d07340ef46beab1",
+    "S05_ClearanceDemand_WSAPlayerARM_20261122_235652_744_events.csv": "64220d6d778bc17660a1b32c7a2154bb9fda3fa38d235db939502cea495942ad",
+    "S05_ClearanceDemand_WSAPlayerARM_20261122_235652_744_geometry.jsonl": "4b24b120f514a12ab77353d2049a448562b67f588d526f2aed5aa0c5090cdb2d",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_125328_393_frames.csv": "d9b06f920f28de04296d23bc242bd095a708717710c915f76030430abf44c44e",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_125328_393_summary.txt": "c84a4ed939af1f9ee81d08a1fb8011c7ee1a5c4182433562af193173f1ef21ee",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_125328_393_events.csv": "1c85ccf0ef1499cc6742881127b7e03e7c87969a6c8a6eaed355db884fa5d6a8",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_125328_393_geometry.jsonl": "1ff1f7297364fbb1f26ddf9c8dea7ee5bf407d3c48fe9ed20e0d295cfcf281d7",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_130324_831_frames.csv": "b8997bbb4a530a88117c0bc068d3053f9bb4d93723512c4c869e7a359f31acc4",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_130324_831_summary.txt": "a48a7647c257cf161697f46325e588ec1487a3f35ce8dc5ae2cebf6696fec3eb",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_130324_831_events.csv": "6a62229a8fdb71d27eb720af3c98c946db487714eeeefc11009231c5f855bb12",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_130324_831_geometry.jsonl": "81c35e4431b5f9dcac279be3caf907ae8e062a964fe1ce292ea17c76dcf5e293",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_131323_556_frames.csv": "de3020c0887e09ec6122166304db0deda2bb0b8774a17b28b8e796617a04c64f",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_131323_556_summary.txt": "c01ff33905962ac00e80eb363a73c05420ab040558b26eab1b091299eb57e8be",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_131323_556_events.csv": "f896c0f472021226cd7f7bea80a6256c3a8c9ff7b316e7ad129aed047dade5d3",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_131323_556_geometry.jsonl": "6be4265e2712ec0686f166b1060458cc3e4176fe82cdced675e0854f97e5fd59",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_131934_251_frames.csv": "09fa4bf4ca0574ea75ee0f66f92a2f78ef84fd629f7aaf93d1b966525a0ad7bf",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_131934_251_summary.txt": "0ed7850d232d5b384b84fab5cba258c13c5a12635b87791c106f81191e6507aa",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_131934_251_events.csv": "de7d5667e3a6b036815a714504c9773547c48fdab69d2c2691dca57162040114",
+    "S05_ClearanceDemand_WSAPlayerARM_20261123_131934_251_geometry.jsonl": "f63ab655619557c13e37d4da45604f10042bf1ece5ec1120074fd7c13c201939"
+  },
+  "original_results_sha256": {
+    "validation_candidates.json": "b959ee18a207dd3bc8b03fb010e402f43dce61daa5d2388b14322c902510daf5",
+    "selection_freeze.json": "ed48a65f41e6969869d46a42de28bd533ddc6bfde73c6e41fba4e5e490dbdb23",
+    "validation_predictions.csv": "3a7e5270b203e6467d8f8e4dbc829830edf58d909babddd9dd9ac36174cad5e5",
+    "validation_metrics.csv": "dd25d041a9bdc3a9ce0f5844757da58ce3b67fdd26c53b8ef7de32fe0d4a273b",
+    "test_predictions.csv": "2f16d85e14d33ca984d5137404cd470024085b9b5bda1f7f205e141d3b2ea11b",
+    "test_metrics.csv": "319e54b988190db1a733db5a7c6d139a5882517a0d2f94ed7a61aab172ed920b",
+    "test_episode_alerts.csv": "c4125a7beecdbaddcecf44fb08ab0357e5ff3460c9a0d3ac3c43b75077f58b6c",
+    "models/gbdt.pkl": "a76e91b674d82c2f72281e711c3a8349402c5d1774f557458c95fb48de0d76d1",
+    "models/geometry_tree.pkl": "376df72c2bfef1aaa091e280de198166e65e7e57cae87bb50df911a03d744bd8",
+    "models/tcn.pt": "7f98b61484300606a7258f64be4596951e5df4d0a02b6b15a860dfac751f2fb1",
+    "models/tcn_normalization.json": "f9dd9ea54291f1b96f6a2ea327050880a0d46df93383974ba2ab3a80ccaa256e",
+    "models/tcn_s05_h1_h5_candidate.json": "b96dc83506b90ce34cd367fda58226b3b3c5a0de1ee90c6ccdc6b20aaf641562",
+    "models/tcn_s05_parity_windows.json": "89cf0a7fb90ef5c91219e820021515ade70b302e4a8995f07eee03b834f88aea",
+    "candidate_export_parity.json": "5c7c1d227f681e1e3e16677889121209e955bf0fdd68bfbf3197515e916cdcb8"
+  },
+  "original_development_test_tcn": [
+    {
+      "horizon": 1,
+      "origins": 1528,
+      "positives": 14,
+      "average_precision": 0.49823495863525913,
+      "mae_ms": 0.2576333241568412
+    },
+    {
+      "horizon": 5,
+      "origins": 1528,
+      "positives": 31,
+      "average_precision": 0.5494154128830989,
+      "mae_ms": 0.4051922062337721
+    }
+  ]
+}

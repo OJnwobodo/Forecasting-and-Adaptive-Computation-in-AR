@@ -1,0 +1,182 @@
+{
+  "verification": "archived development provenance and host-side functional checks",
+  "checked_utc": "2026-12-23T09:58:42.322049+00:00",
+  "checks": [
+    {
+      "check": "Archived source bytes: reference_code/train_s05_h1_h5.py",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen identity: reference_code/train_s05_h1_h5.py",
+      "status": "PASS"
+    },
+    {
+      "check": "Archived source bytes: reference_code/audit_s05_reference.py",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen identity: reference_code/audit_s05_reference.py",
+      "status": "PASS"
+    },
+    {
+      "check": "Archived source bytes: reference_code/export_s05_tcn_candidate.py",
+      "status": "PASS"
+    },
+    {
+      "check": "Archived source bytes: evaluation_plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen identity: evaluation_plan.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Archived source bytes: validation_candidates.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen model asset: gbdt.pkl",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen model asset: geometry_tree.pkl",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen model asset: tcn.pt",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen model asset: tcn_normalization.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Three training, one validation, one development-test session",
+      "status": "PASS"
+    },
+    {
+      "check": "Session assignments match the frozen record",
+      "status": "PASS"
+    },
+    {
+      "check": "Development session splits do not overlap",
+      "status": "PASS"
+    },
+    {
+      "check": "Twelve-person cohort is separate from development sessions",
+      "status": "PASS"
+    },
+    {
+      "check": "Recorded development test excluded from selection; no refit",
+      "status": "PASS"
+    },
+    {
+      "check": "H1/H5, 32-frame histories, and 29 frozen input channels",
+      "status": "PASS"
+    },
+    {
+      "check": "Development training seed and epochs",
+      "status": "PASS"
+    },
+    {
+      "check": "Original forward-label and grab-boundary checks",
+      "status": "PASS"
+    },
+    {
+      "check": "Complete recorded candidate grid: geometry_tree",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen within-family choice: geometry_tree",
+      "status": "PASS"
+    },
+    {
+      "check": "Complete recorded candidate grid: gbdt",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen within-family choice: gbdt",
+      "status": "PASS"
+    },
+    {
+      "check": "Complete recorded candidate grid: tcn",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen within-family choice: tcn",
+      "status": "PASS"
+    },
+    {
+      "check": "Recorded validation AP/MAE rule selects the deployed TCN",
+      "status": "PASS"
+    },
+    {
+      "check": "Separate H1/H5 estimators: gbdt",
+      "status": "PASS"
+    },
+    {
+      "check": "GBDT settings reported in the paper",
+      "status": "PASS"
+    },
+    {
+      "check": "Separate H1/H5 estimators: geometry_tree",
+      "status": "PASS"
+    },
+    {
+      "check": "Context-only geometry-tree settings",
+      "status": "PASS"
+    },
+    {
+      "check": "Development eligibility matches the paper previous-work input rule",
+      "status": "PASS"
+    },
+    {
+      "check": "Calibration excludes positive, non-fine, and already-expensive origins",
+      "status": "PASS"
+    },
+    {
+      "check": "Deployment H5 threshold is the recorded float32 conversion",
+      "status": "PASS"
+    },
+    {
+      "check": "TCN architecture and parameter count reported in the paper",
+      "status": "PASS"
+    },
+    {
+      "check": "Original trained checkpoint and deployed JSON weights agree",
+      "status": "PASS"
+    },
+    {
+      "check": "Host PyTorch output agrees with 64 stored parity cases",
+      "status": "PASS"
+    },
+    {
+      "check": "Independent NumPy export agrees with stored parity cases",
+      "status": "PASS"
+    }
+  ],
+  "passed": 38,
+  "failures": 0,
+  "selected_family_from_recorded_validation": "tcn",
+  "candidates": 8,
+  "session_split": [
+    3,
+    1,
+    1
+  ],
+  "pytorch_vs_stored_max_error_ms": 1.1769384400395211e-07,
+  "numpy_vs_stored_max_error_ms": 8.939587132772431e-07,
+  "raw_development_data_used": false,
+  "training_performed": false,
+  "validation_AP_recomputed": false,
+  "thresholds_recalibrated": false,
+  "on_device_parity_test_performed": false,
+  "freeze_sha256": "ed48a65f41e6969869d46a42de28bd533ddc6bfde73c6e41fba4e5e490dbdb23",
+  "environment": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.17.1",
+    "torch": "2.7.1",
+    "scikit-learn": "1.5.2"
+  }
+}
